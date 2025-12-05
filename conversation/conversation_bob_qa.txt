@@ -1,0 +1,36 @@
+[Thu Oct 30 14:49:51 2025] qa: hiu
+[Thu Oct 30 14:49:55 2025] bob: oi
+[Thu Oct 30 19:55:22 2025] bob: hij
+[Thu Oct 30 19:55:27 2025] qa: ok
+[Thu Oct 30 20:01:39 2025] bob: ok qanh
+[Thu Oct 30 20:04:35 2025] qa: ok
+[Sat Nov  1 14:39:12 2025] bob: hello qa!
+[Sat Nov  1 14:40:28 2025] bob: how are you
+[Sat Nov  1 14:40:50 2025] qa: so so
+[Thu Nov  6 22:48:45 2025] qa: hello bob
+[Thu Nov  6 22:49:07 2025] bob: hello qa
+[Thu Nov  6 22:58:38 2025] bob: hi
+[Thu Nov  6 22:59:59 2025] qa: hi
+[Thu Nov  6 23:49:03 2025] qa: hi qa
+[Thu Nov  6 23:51:25 2025] qa: hi
+[Thu Nov 20 11:43:31 2025] qa: hi
+[Thu Nov 20 12:02:34 2025] qa: 123
+[Thu Nov 20 12:02:56 2025] qa: file
+[Thu Nov 20 12:17:26 2025] qa: [FILE TRANSFER] file.txt
+[Thu Nov 20 12:22:04 2025] qa: [FILE TRANSFER] file.txt
+[Thu Nov 20 12:37:33 2025] qa: [FILE TRANSFER] file.txt
+[Thu Nov 20 12:41:35 2025] qa: [FILE TRANSFER] file.txt
+[Thu Nov 20 12:43:59 2025] qa: [FILE TRANSFER] test.txt
+[Thu Nov 20 12:51:34 2025] qa: [FILE TRANSFER] large_text.txt
+[Thu Nov 20 12:55:52 2025] qa: [FILE TRANSFER] large_text.txt
+[Thu Nov 20 12:57:33 2025] qa: [FILE TRANSFER] big_file.bin
+[Thu Nov 20 13:02:53 2025] qa: [FILE TRANSFER] large_text.txt
+[Thu Nov 20 13:07:51 2025] qa: [FILE TRANSFER] large_text.txt
+[Thu Nov 20 18:05:33 2025] qa: [FILE TRANSFER] large_text.txt
+[2025-12-01 17:50:29] bob: File transfer /home/nguyenvanbao23it016/test.txt
+[2025-12-01 18:22:11] qa: hi
+[2025-12-01 18:25:29] qa: File transfer test.txt (13 bytes)
+[2025-12-02 20:43:26] qa: ancucheo
+[2025-12-02 20:51:21] bob: hi 
+[2025-12-02 21:01:40] qa: hi bob
+[2025-12-02 21:29:07] qa: hi bob

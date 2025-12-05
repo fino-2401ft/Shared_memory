@@ -1,0 +1,2734 @@
+[Fri Oct 31 23:05:40 2025] Conversation directory created or exists
+[Fri Oct 31 23:05:40 2025] Loaded 6 users from user.txt
+[Fri Oct 31 23:05:40 2025] Loaded 5 groups from group.txt
+[Fri Oct 31 23:05:40 2025] Server started
+[Fri Oct 31 23:05:40 2025] Shared memory initialized
+[Fri Oct 31 23:05:40 2025] Client 1 connected
+[Fri Oct 31 23:05:40 2025] Client 6 connected
+[Fri Oct 31 23:05:40 2025] Client 7 connected
+[Fri Oct 31 23:05:40 2025] Client 8 connected
+[Fri Oct 31 23:05:40 2025] Client 11 connected
+[Fri Oct 31 23:05:40 2025] Client 9 connected
+[Fri Oct 31 23:05:40 2025] Client 17 connected
+[Fri Oct 31 23:05:40 2025] Client 15 connected
+[Fri Oct 31 23:05:40 2025] Client 16 connected
+[Fri Oct 31 23:05:40 2025] Client 5 connected
+[Fri Oct 31 23:05:40 2025] Client 10 connected
+[Fri Oct 31 23:05:40 2025] Client 2 connected
+[Fri Oct 31 23:05:40 2025] Client 3 connected
+[Fri Oct 31 23:05:40 2025] Client 13 connected
+[Fri Oct 31 23:05:40 2025] Client 12 connected
+[Fri Oct 31 23:05:40 2025] Client 22 connected
+[Fri Oct 31 23:05:40 2025] Client 24 connected
+[Fri Oct 31 23:05:40 2025] Client 27 connected
+[Fri Oct 31 23:05:40 2025] Client 28 connected
+[Fri Oct 31 23:05:40 2025] Client 29 connected
+[Fri Oct 31 23:05:40 2025] Client 31 connected
+[Fri Oct 31 23:05:40 2025] Client 33 connected
+[Fri Oct 31 23:05:40 2025] Client 34 connected
+[Fri Oct 31 23:05:40 2025] Client 37 connected
+[Fri Oct 31 23:05:40 2025] Client 39 connected
+[Fri Oct 31 23:05:40 2025] Client 41 connected
+[Fri Oct 31 23:05:40 2025] Client 45 connected
+[Fri Oct 31 23:05:40 2025] Client 46 connected
+[Fri Oct 31 23:05:40 2025] Client 48 connected
+[Fri Oct 31 23:05:40 2025] Client 51 connected
+[Fri Oct 31 23:05:40 2025] Client 52 connected
+[Fri Oct 31 23:05:40 2025] Client 56 connected
+[Fri Oct 31 23:05:40 2025] Client 64 connected
+[Fri Oct 31 23:05:40 2025] Client 65 connected
+[Fri Oct 31 23:05:40 2025] Client 0 connected
+[Fri Oct 31 23:05:40 2025] Client 30 connected
+[Fri Oct 31 23:05:40 2025] Client 25 connected
+[Fri Oct 31 23:05:40 2025] Client 20 connected
+[Fri Oct 31 23:05:40 2025] Client 32 connected
+[Fri Oct 31 23:05:40 2025] Client 23 connected
+[Fri Oct 31 23:05:40 2025] Client 26 connected
+[Fri Oct 31 23:05:40 2025] Client 19 connected
+[Fri Oct 31 23:05:40 2025] Client 18 connected
+[Fri Oct 31 23:05:40 2025] Client 60 connected
+[Fri Oct 31 23:05:40 2025] Client 35 connected
+[Fri Oct 31 23:05:40 2025] Client 21 connected
+[Fri Oct 31 23:05:40 2025] Client 36 connected
+[Fri Oct 31 23:05:40 2025] Client 38 connected
+[Fri Oct 31 23:05:40 2025] Client 42 connected
+[Fri Oct 31 23:05:40 2025] Client 47 connected
+[Fri Oct 31 23:05:40 2025] Client 49 connected
+[Fri Oct 31 23:05:40 2025] Client 50 connected
+[Fri Oct 31 23:05:40 2025] Client 53 connected
+[Fri Oct 31 23:05:40 2025] Client 40 connected
+[Fri Oct 31 23:05:40 2025] Client 58 connected
+[Fri Oct 31 23:05:40 2025] Client 44 connected
+[Fri Oct 31 23:05:40 2025] Client 57 connected
+[Fri Oct 31 23:05:40 2025] Client 54 connected
+[Fri Oct 31 23:05:40 2025] Client 55 connected
+[Fri Oct 31 23:05:40 2025] Client 66 connected
+[Fri Oct 31 23:05:40 2025] Client 14 connected
+[Fri Oct 31 23:05:40 2025] Client 4 connected
+[Fri Oct 31 23:05:40 2025] Client 67 connected
+[Fri Oct 31 23:05:40 2025] Client 43 connected
+[Fri Oct 31 23:05:40 2025] Client 62 connected
+[Fri Oct 31 23:05:40 2025] Client 61 connected
+[Fri Oct 31 23:05:40 2025] Client 59 connected
+[Fri Oct 31 23:05:40 2025] Client 68 connected
+[Fri Oct 31 23:05:40 2025] Client 63 connected
+[Fri Oct 31 23:05:40 2025] Client 69 connected
+[Fri Oct 31 23:05:40 2025] Client 70 connected
+[Fri Oct 31 23:05:40 2025] Client 71 connected
+[Fri Oct 31 23:05:40 2025] Client 72 connected
+[Fri Oct 31 23:05:40 2025] Client 73 connected
+[Fri Oct 31 23:05:40 2025] Client 74 connected
+[Fri Oct 31 23:05:40 2025] Client 76 connected
+[Fri Oct 31 23:05:40 2025] Client 77 connected
+[Fri Oct 31 23:05:40 2025] Client 78 connected
+[Fri Oct 31 23:05:40 2025] Client 79 connected
+[Fri Oct 31 23:05:40 2025] Client 80 connected
+[Fri Oct 31 23:05:40 2025] Client 81 connected
+[Fri Oct 31 23:05:40 2025] Client 82 connected
+[Fri Oct 31 23:05:40 2025] Client 83 connected
+[Fri Oct 31 23:05:40 2025] Client 84 connected
+[Fri Oct 31 23:05:40 2025] Client 85 connected
+[Fri Oct 31 23:05:40 2025] Client 86 connected
+[Fri Oct 31 23:05:40 2025] Client 87 connected
+[Fri Oct 31 23:05:40 2025] Client 88 connected
+[Fri Oct 31 23:05:40 2025] Client 89 connected
+[Fri Oct 31 23:05:40 2025] Client 90 connected
+[Fri Oct 31 23:05:40 2025] Client 91 connected
+[Fri Oct 31 23:05:40 2025] Client 92 connected
+[Fri Oct 31 23:05:40 2025] Client 93 connected
+[Fri Oct 31 23:05:40 2025] Client 94 connected
+[Fri Oct 31 23:05:40 2025] Client 96 connected
+[Fri Oct 31 23:05:40 2025] Client 95 connected
+[Fri Oct 31 23:05:40 2025] Client 97 connected
+[Fri Oct 31 23:05:40 2025] Client 98 connected
+[Fri Oct 31 23:05:40 2025] Client 75 connected
+[Fri Oct 31 23:05:40 2025] Client 99 connected
+[Sat Nov  1 10:53:11 2025] Server shutting down...
+[Sat Nov  1 10:53:48 2025] Conversation directory created or exists
+[Sat Nov  1 10:53:48 2025] Loaded 6 users from user.txt
+[Sat Nov  1 10:53:48 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 10:53:48 2025] Server started
+[Sat Nov  1 10:53:48 2025] Shared memory initialized
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 1
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 3
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 4
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 5
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 6
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 7
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 8
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 9
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 11
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 17
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 22
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 23
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 28
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 29
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 45
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 47
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 52
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 59
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 63
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 80
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 99
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 31
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 32
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 33
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 13
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 36
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 15
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 38
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 16
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 39
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 18
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 40
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 19
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 42
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 20
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 43
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 21
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 44
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 24
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 46
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 30
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 48
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 25
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 49
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 35
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 34
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 50
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 26
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 37
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 41
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 51
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 54
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 55
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 56
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 61
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 57
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 83
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 81
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 85
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 62
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 93
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 66
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 94
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 72
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 96
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 68
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 89
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 65
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 90
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 74
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 97
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 77
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 91
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 75
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 87
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 58
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 86
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 95
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 79
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 82
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 92
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 98
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 67
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 69
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 84
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 88
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 73
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 70
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 60
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 76
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 71
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 78
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 64
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 0
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 2
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 14
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 12
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 27
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 53
+[Sat Nov  1 10:53:48 2025] Monitoring client slot 10
+[Sat Nov  1 10:59:21 2025] Conversation directory created or exists
+[Sat Nov  1 10:59:21 2025] Loaded 6 users from user.txt
+[Sat Nov  1 10:59:21 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 10:59:21 2025] Server started
+[Sat Nov  1 10:59:21 2025] Shared memory initialized
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 1
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 2
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 3
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 8
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 9
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 11
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 13
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 14
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 15
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 16
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 17
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 6
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 4
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 10
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 7
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 18
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 12
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 19
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 20
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 21
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 22
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 23
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 24
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 25
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 26
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 27
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 28
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 5
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 29
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 30
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 31
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 32
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 33
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 34
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 35
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 42
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 43
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 45
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 37
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 36
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 0
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 39
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 40
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 38
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 46
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 47
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 44
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 41
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 49
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 50
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 51
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 53
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 54
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 56
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 57
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 58
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 60
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 61
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 63
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 64
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 65
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 66
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 67
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 68
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 69
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 70
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 71
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 72
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 73
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 74
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 75
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 77
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 79
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 81
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 48
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 62
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 59
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 55
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 52
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 82
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 83
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 87
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 88
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 92
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 93
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 94
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 80
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 78
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 90
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 76
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 91
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 95
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 89
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 86
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 96
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 97
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 98
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 85
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 99
+[Sat Nov  1 10:59:21 2025] Monitoring client slot 84
+[Sat Nov  1 10:59:41 2025] Server shutting down...
+[Sat Nov  1 10:59:54 2025] Conversation directory created or exists
+[Sat Nov  1 10:59:54 2025] Loaded 6 users from user.txt
+[Sat Nov  1 10:59:54 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 10:59:54 2025] Server started
+[Sat Nov  1 10:59:54 2025] Shared memory initialized
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 10
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 11
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 12
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 13
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 14
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 15
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 9
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 1
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 16
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 18
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 20
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 21
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 22
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 23
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 24
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 25
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 26
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 27
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 28
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 29
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 30
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 31
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 32
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 33
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 34
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 35
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 36
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 37
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 38
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 39
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 40
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 41
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 43
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 46
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 45
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 3
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 4
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 6
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 47
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 7
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 5
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 2
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 8
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 17
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 0
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 53
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 19
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 42
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 44
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 48
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 49
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 50
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 51
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 52
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 54
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 55
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 56
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 57
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 58
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 59
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 60
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 61
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 62
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 63
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 64
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 65
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 66
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 67
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 71
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 72
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 73
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 74
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 75
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 76
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 77
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 78
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 79
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 80
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 81
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 82
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 83
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 84
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 85
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 86
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 87
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 88
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 89
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 90
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 91
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 92
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 93
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 94
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 95
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 96
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 97
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 98
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 99
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 70
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 69
+[Sat Nov  1 10:59:54 2025] Monitoring client slot 68
+[Sat Nov  1 11:00:12 2025] Server shutting down...
+[Sat Nov  1 11:00:34 2025] Server shutting down...
+[Sat Nov  1 11:03:38 2025] Conversation directory created or exists
+[Sat Nov  1 11:03:38 2025] Loaded 6 users from user.txt
+[Sat Nov  1 11:03:38 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 11:03:38 2025] Server started
+[Sat Nov  1 11:03:38 2025] Shared memory initialized
+[Sat Nov  1 11:03:38 2025] Client 6 connected
+[Sat Nov  1 11:03:38 2025] Client 7 connected
+[Sat Nov  1 11:03:38 2025] Client 8 connected
+[Sat Nov  1 11:03:38 2025] Client 9 connected
+[Sat Nov  1 11:03:38 2025] Client 10 connected
+[Sat Nov  1 11:03:38 2025] Client 11 connected
+[Sat Nov  1 11:03:38 2025] Client 12 connected
+[Sat Nov  1 11:03:38 2025] Client 13 connected
+[Sat Nov  1 11:03:38 2025] Client 0 connected
+[Sat Nov  1 11:03:38 2025] Client 1 connected
+[Sat Nov  1 11:03:38 2025] Client 14 connected
+[Sat Nov  1 11:03:38 2025] Client 17 connected
+[Sat Nov  1 11:03:38 2025] Client 2 connected
+[Sat Nov  1 11:03:38 2025] Client 20 connected
+[Sat Nov  1 11:03:38 2025] Client 19 connected
+[Sat Nov  1 11:03:38 2025] Client 15 connected
+[Sat Nov  1 11:03:38 2025] Client 18 connected
+[Sat Nov  1 11:03:38 2025] Client 5 connected
+[Sat Nov  1 11:03:38 2025] Client 4 connected
+[Sat Nov  1 11:03:38 2025] Client 3 connected
+[Sat Nov  1 11:03:38 2025] Client 16 connected
+[Sat Nov  1 11:03:38 2025] Client 21 connected
+[Sat Nov  1 11:03:38 2025] Client 22 connected
+[Sat Nov  1 11:03:38 2025] Client 23 connected
+[Sat Nov  1 11:03:38 2025] Client 24 connected
+[Sat Nov  1 11:03:38 2025] Client 25 connected
+[Sat Nov  1 11:03:38 2025] Client 26 connected
+[Sat Nov  1 11:03:38 2025] Client 28 connected
+[Sat Nov  1 11:03:38 2025] Client 27 connected
+[Sat Nov  1 11:03:38 2025] Client 29 connected
+[Sat Nov  1 11:03:38 2025] Client 30 connected
+[Sat Nov  1 11:03:38 2025] Client 32 connected
+[Sat Nov  1 11:03:38 2025] Client 33 connected
+[Sat Nov  1 11:03:38 2025] Client 31 connected
+[Sat Nov  1 11:03:38 2025] Client 34 connected
+[Sat Nov  1 11:03:38 2025] Client 35 connected
+[Sat Nov  1 11:03:38 2025] Client 36 connected
+[Sat Nov  1 11:03:38 2025] Client 37 connected
+[Sat Nov  1 11:03:38 2025] Client 39 connected
+[Sat Nov  1 11:03:38 2025] Client 38 connected
+[Sat Nov  1 11:03:38 2025] Client 40 connected
+[Sat Nov  1 11:03:38 2025] Client 41 connected
+[Sat Nov  1 11:03:38 2025] Client 42 connected
+[Sat Nov  1 11:03:38 2025] Client 43 connected
+[Sat Nov  1 11:03:38 2025] Client 45 connected
+[Sat Nov  1 11:03:38 2025] Client 44 connected
+[Sat Nov  1 11:03:38 2025] Client 46 connected
+[Sat Nov  1 11:03:38 2025] Client 47 connected
+[Sat Nov  1 11:03:38 2025] Client 48 connected
+[Sat Nov  1 11:03:38 2025] Client 51 connected
+[Sat Nov  1 11:03:38 2025] Client 66 connected
+[Sat Nov  1 11:03:38 2025] Client 52 connected
+[Sat Nov  1 11:03:38 2025] Client 59 connected
+[Sat Nov  1 11:03:38 2025] Client 56 connected
+[Sat Nov  1 11:03:38 2025] Client 57 connected
+[Sat Nov  1 11:03:38 2025] Client 60 connected
+[Sat Nov  1 11:03:38 2025] Client 53 connected
+[Sat Nov  1 11:03:38 2025] Client 58 connected
+[Sat Nov  1 11:03:38 2025] Client 80 connected
+[Sat Nov  1 11:03:38 2025] Client 75 connected
+[Sat Nov  1 11:03:38 2025] Client 55 connected
+[Sat Nov  1 11:03:38 2025] Client 64 connected
+[Sat Nov  1 11:03:38 2025] Client 50 connected
+[Sat Nov  1 11:03:38 2025] Client 74 connected
+[Sat Nov  1 11:03:38 2025] Client 69 connected
+[Sat Nov  1 11:03:38 2025] Client 73 connected
+[Sat Nov  1 11:03:38 2025] Client 61 connected
+[Sat Nov  1 11:03:38 2025] Client 63 connected
+[Sat Nov  1 11:03:38 2025] Client 65 connected
+[Sat Nov  1 11:03:38 2025] Client 68 connected
+[Sat Nov  1 11:03:38 2025] Client 77 connected
+[Sat Nov  1 11:03:38 2025] Client 54 connected
+[Sat Nov  1 11:03:38 2025] Client 70 connected
+[Sat Nov  1 11:03:38 2025] Client 79 connected
+[Sat Nov  1 11:03:38 2025] Client 78 connected
+[Sat Nov  1 11:03:38 2025] Client 67 connected
+[Sat Nov  1 11:03:38 2025] Client 76 connected
+[Sat Nov  1 11:03:38 2025] Client 71 connected
+[Sat Nov  1 11:03:38 2025] Client 81 connected
+[Sat Nov  1 11:03:38 2025] Client 72 connected
+[Sat Nov  1 11:03:38 2025] Client 62 connected
+[Sat Nov  1 11:03:38 2025] Client 49 connected
+[Sat Nov  1 11:03:38 2025] Client 82 connected
+[Sat Nov  1 11:03:38 2025] Client 83 connected
+[Sat Nov  1 11:03:38 2025] Client 84 connected
+[Sat Nov  1 11:03:38 2025] Client 86 connected
+[Sat Nov  1 11:03:38 2025] Client 87 connected
+[Sat Nov  1 11:03:38 2025] Client 88 connected
+[Sat Nov  1 11:03:38 2025] Client 89 connected
+[Sat Nov  1 11:03:38 2025] Client 90 connected
+[Sat Nov  1 11:03:38 2025] Client 91 connected
+[Sat Nov  1 11:03:38 2025] Client 95 connected
+[Sat Nov  1 11:03:38 2025] Client 92 connected
+[Sat Nov  1 11:03:38 2025] Client 93 connected
+[Sat Nov  1 11:03:38 2025] Client 94 connected
+[Sat Nov  1 11:03:38 2025] Client 96 connected
+[Sat Nov  1 11:03:38 2025] Client 85 connected
+[Sat Nov  1 11:03:38 2025] Client 99 connected
+[Sat Nov  1 11:03:38 2025] Client 97 connected
+[Sat Nov  1 11:03:38 2025] Client 98 connected
+[Sat Nov  1 11:29:37 2025] Conversation directory created or exists
+[Sat Nov  1 11:29:37 2025] Loaded 6 users from user.txt
+[Sat Nov  1 11:29:37 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 11:29:37 2025] Server started
+[Sat Nov  1 11:29:37 2025] Shared memory initialized
+[Sat Nov  1 11:29:37 2025] Client 2 connected
+[Sat Nov  1 11:29:37 2025] Client 13 connected
+[Sat Nov  1 11:29:37 2025] Client 0 connected
+[Sat Nov  1 11:29:37 2025] Client 51 connected
+[Sat Nov  1 11:29:37 2025] Client 24 connected
+[Sat Nov  1 11:29:37 2025] Client 14 connected
+[Sat Nov  1 11:29:37 2025] Client 15 connected
+[Sat Nov  1 11:29:37 2025] Client 16 connected
+[Sat Nov  1 11:29:37 2025] Client 10 connected
+[Sat Nov  1 11:29:37 2025] Client 3 connected
+[Sat Nov  1 11:29:37 2025] Client 5 connected
+[Sat Nov  1 11:29:37 2025] Client 7 connected
+[Sat Nov  1 11:29:37 2025] Client 4 connected
+[Sat Nov  1 11:29:37 2025] Client 6 connected
+[Sat Nov  1 11:29:37 2025] Client 11 connected
+[Sat Nov  1 11:29:37 2025] Client 9 connected
+[Sat Nov  1 11:29:37 2025] Client 21 connected
+[Sat Nov  1 11:29:37 2025] Client 22 connected
+[Sat Nov  1 11:29:37 2025] Client 17 connected
+[Sat Nov  1 11:29:37 2025] Client 18 connected
+[Sat Nov  1 11:29:37 2025] Client 19 connected
+[Sat Nov  1 11:29:37 2025] Client 20 connected
+[Sat Nov  1 11:29:37 2025] Client 25 connected
+[Sat Nov  1 11:29:37 2025] Client 50 connected
+[Sat Nov  1 11:29:37 2025] Client 23 connected
+[Sat Nov  1 11:29:37 2025] Client 12 connected
+[Sat Nov  1 11:29:37 2025] Client 26 connected
+[Sat Nov  1 11:29:37 2025] Client 27 connected
+[Sat Nov  1 11:29:37 2025] Client 28 connected
+[Sat Nov  1 11:29:37 2025] Client 8 connected
+[Sat Nov  1 11:29:37 2025] Client 29 connected
+[Sat Nov  1 11:29:37 2025] Client 30 connected
+[Sat Nov  1 11:29:37 2025] Client 31 connected
+[Sat Nov  1 11:29:37 2025] Client 32 connected
+[Sat Nov  1 11:29:37 2025] Client 35 connected
+[Sat Nov  1 11:29:37 2025] Client 33 connected
+[Sat Nov  1 11:29:37 2025] Client 48 connected
+[Sat Nov  1 11:29:37 2025] Client 49 connected
+[Sat Nov  1 11:29:37 2025] Client 46 connected
+[Sat Nov  1 11:29:37 2025] Client 44 connected
+[Sat Nov  1 11:29:37 2025] Client 34 connected
+[Sat Nov  1 11:29:37 2025] Client 40 connected
+[Sat Nov  1 11:29:37 2025] Client 1 connected
+[Sat Nov  1 11:29:37 2025] Client 41 connected
+[Sat Nov  1 11:29:37 2025] Client 42 connected
+[Sat Nov  1 11:29:37 2025] Client 59 connected
+[Sat Nov  1 11:29:37 2025] Client 45 connected
+[Sat Nov  1 11:29:37 2025] Client 38 connected
+[Sat Nov  1 11:29:37 2025] Client 61 connected
+[Sat Nov  1 11:29:37 2025] Client 43 connected
+[Sat Nov  1 11:29:37 2025] Client 47 connected
+[Sat Nov  1 11:29:37 2025] Client 39 connected
+[Sat Nov  1 11:29:37 2025] Client 63 connected
+[Sat Nov  1 11:29:37 2025] Client 36 connected
+[Sat Nov  1 11:29:37 2025] Client 37 connected
+[Sat Nov  1 11:29:37 2025] Client 54 connected
+[Sat Nov  1 11:29:37 2025] Client 65 connected
+[Sat Nov  1 11:29:37 2025] Client 56 connected
+[Sat Nov  1 11:29:37 2025] Client 62 connected
+[Sat Nov  1 11:29:37 2025] Client 60 connected
+[Sat Nov  1 11:29:37 2025] Client 58 connected
+[Sat Nov  1 11:29:37 2025] Client 57 connected
+[Sat Nov  1 11:29:37 2025] Client 55 connected
+[Sat Nov  1 11:29:37 2025] Client 53 connected
+[Sat Nov  1 11:29:37 2025] Client 52 connected
+[Sat Nov  1 11:29:37 2025] Client 66 connected
+[Sat Nov  1 11:29:37 2025] Client 64 connected
+[Sat Nov  1 11:29:37 2025] Client 67 connected
+[Sat Nov  1 11:29:37 2025] Client 68 connected
+[Sat Nov  1 11:29:37 2025] Client 70 connected
+[Sat Nov  1 11:29:37 2025] Client 69 connected
+[Sat Nov  1 11:29:37 2025] Client 72 connected
+[Sat Nov  1 11:29:37 2025] Client 71 connected
+[Sat Nov  1 11:29:37 2025] Client 74 connected
+[Sat Nov  1 11:29:37 2025] Client 75 connected
+[Sat Nov  1 11:29:37 2025] Client 76 connected
+[Sat Nov  1 11:29:37 2025] Client 77 connected
+[Sat Nov  1 11:29:37 2025] Client 78 connected
+[Sat Nov  1 11:29:37 2025] Client 79 connected
+[Sat Nov  1 11:29:37 2025] Client 80 connected
+[Sat Nov  1 11:29:37 2025] Client 81 connected
+[Sat Nov  1 11:29:37 2025] Client 82 connected
+[Sat Nov  1 11:29:37 2025] Client 83 connected
+[Sat Nov  1 11:29:37 2025] Client 73 connected
+[Sat Nov  1 11:29:37 2025] Client 84 connected
+[Sat Nov  1 11:29:37 2025] Client 85 connected
+[Sat Nov  1 11:29:37 2025] Client 87 connected
+[Sat Nov  1 11:29:37 2025] Client 88 connected
+[Sat Nov  1 11:29:37 2025] Client 94 connected
+[Sat Nov  1 11:29:37 2025] Client 96 connected
+[Sat Nov  1 11:29:37 2025] Client 86 connected
+[Sat Nov  1 11:29:37 2025] Client 93 connected
+[Sat Nov  1 11:29:37 2025] Client 95 connected
+[Sat Nov  1 11:29:37 2025] Client 97 connected
+[Sat Nov  1 11:29:37 2025] Client 98 connected
+[Sat Nov  1 11:29:37 2025] Client 92 connected
+[Sat Nov  1 11:29:37 2025] Client 91 connected
+[Sat Nov  1 11:29:37 2025] Client 90 connected
+[Sat Nov  1 11:29:37 2025] Client 89 connected
+[Sat Nov  1 11:29:37 2025] Client 99 connected
+[Sat Nov  1 11:54:00 2025] Server shutting down...
+[Sat Nov  1 11:54:24 2025] Conversation directory created or exists
+[Sat Nov  1 11:54:24 2025] Loaded 6 users from user.txt
+[Sat Nov  1 11:54:24 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 11:54:24 2025] Server started
+[Sat Nov  1 11:54:24 2025] Shared memory initialized
+[Sat Nov  1 11:54:24 2025] Client 0 connected
+[Sat Nov  1 11:54:24 2025] Client 2 connected
+[Sat Nov  1 11:54:24 2025] Client 1 connected
+[Sat Nov  1 11:54:24 2025] Client 3 connected
+[Sat Nov  1 11:54:24 2025] Client 4 connected
+[Sat Nov  1 11:54:24 2025] Client 5 connected
+[Sat Nov  1 11:54:24 2025] Client 6 connected
+[Sat Nov  1 11:54:24 2025] Client 18 connected
+[Sat Nov  1 11:54:24 2025] Client 7 connected
+[Sat Nov  1 11:54:24 2025] Client 23 connected
+[Sat Nov  1 11:54:24 2025] Client 21 connected
+[Sat Nov  1 11:54:24 2025] Client 12 connected
+[Sat Nov  1 11:54:24 2025] Client 20 connected
+[Sat Nov  1 11:54:24 2025] Client 24 connected
+[Sat Nov  1 11:54:24 2025] Client 8 connected
+[Sat Nov  1 11:54:24 2025] Client 26 connected
+[Sat Nov  1 11:54:24 2025] Client 27 connected
+[Sat Nov  1 11:54:24 2025] Client 28 connected
+[Sat Nov  1 11:54:24 2025] [Sat Nov  1 11:54:24 2025] Client 17 connected
+[Sat Nov  1 11:54:24 2025] Client 22 connected
+[Sat Nov  1 11:54:24 2025] Client 16 connected
+Client 13 connected
+[Sat Nov  1 11:54:24 2025] Client 43 connected
+[Sat Nov  1 11:54:24 2025] Client 11 connected
+[Sat Nov  1 11:54:24 2025] Client 15 connected
+[Sat Nov  1 11:54:24 2025] Client 10 connected
+[Sat Nov  1 11:54:24 2025] Client 44 connected
+[Sat Nov  1 11:54:24 2025] Client 47 connected
+[Sat Nov  1 11:54:24 2025] Client 48 connected
+[Sat Nov  1 11:54:24 2025] Client 45 connected
+[Sat Nov  1 11:54:24 2025] Client 42 connected
+[Sat Nov  1 11:54:24 2025] [Sat Nov  1 11:54:24 2025] Client 25 connected
+[Sat Nov  1 11:54:24 2025] Client 60 connected
+[Sat Nov  1 11:54:24 2025] Client 61 connected
+[Sat Nov  1 11:54:24 2025] Client 59 connected
+[Sat Nov  1 11:54:24 2025] Client 62 connected
+[Sat Nov  1 11:54:24 2025] Client 63 connected
+[Sat Nov  1 11:54:24 2025] Client 64 connected
+[Sat Nov  1 11:54:24 2025] Client 65 connected
+[Sat Nov  1 11:54:24 2025] [Sat Nov  1 11:54:24 2025] Client 9 connected
+[Sat Nov  1 11:54:24 2025] [Sat Nov  1 11:54:24 2025] Client 19 connected
+[Sat Nov  1 11:54:24 2025] Client 14 connected
+Client 41 connected
+Client 40 connected
+Client 39 connected
+[Sat Nov  1 11:54:24 2025] Client 36 connected
+[Sat Nov  1 11:54:24 2025] Client 67 connected
+[Sat Nov  1 11:54:24 2025] Client 71 connected
+[Sat Nov  1 11:54:24 2025] Client 34 connected
+[Sat Nov  1 11:54:24 2025] Client 38 connected
+[Sat Nov  1 11:54:24 2025] Client 35 connected
+[Sat Nov  1 11:54:24 2025] Client 68 connected
+[Sat Nov  1 11:54:24 2025] Client 37 connected
+[Sat Nov  1 11:54:24 2025] Client 33 connected
+[Sat Nov  1 11:54:24 2025] Client 32 connected
+[Sat Nov  1 11:54:24 2025] Client 31 connected
+[Sat Nov  1 11:54:24 2025] Client 53 connected
+[Sat Nov  1 11:54:24 2025] Client 52 connected
+[Sat Nov  1 11:54:24 2025] Client 58 connected
+[Sat Nov  1 11:54:24 2025] Client 55 connected
+[Sat Nov  1 11:54:24 2025] Client 54 connected
+[Sat Nov  1 11:54:24 2025] Client 57 connected
+[Sat Nov  1 11:54:24 2025] Client 50 connected
+[Sat Nov  1 11:54:24 2025] Client 56 connected
+[Sat Nov  1 11:54:24 2025] Client 51 connected
+[Sat Nov  1 11:54:24 2025] Client 66 connected
+[Sat Nov  1 11:54:24 2025] Client 30 connected
+[Sat Nov  1 11:54:24 2025] Client 72 connected
+[Sat Nov  1 11:54:24 2025] Client 74 connected
+[Sat Nov  1 11:54:24 2025] Client 75 connected
+[Sat Nov  1 11:54:24 2025] Client 76 connected
+[Sat Nov  1 11:54:24 2025] Client 77 connected
+[Sat Nov  1 11:54:24 2025] Client 78 connected
+[Sat Nov  1 11:54:24 2025] Client 79 connected
+[Sat Nov  1 11:54:24 2025] Client 80 connected
+[Sat Nov  1 11:54:24 2025] Client 69 connected
+[Sat Nov  1 11:54:24 2025] Client 29 connected
+[Sat Nov  1 11:54:24 2025] Client 46 connected
+[Sat Nov  1 11:54:24 2025] Client 49 connected
+[Sat Nov  1 11:54:24 2025] Client 70 connected
+[Sat Nov  1 11:54:24 2025] Client 73 connected
+[Sat Nov  1 11:54:24 2025] Client 87 connected
+[Sat Nov  1 11:54:24 2025] Client 88 connected
+[Sat Nov  1 11:54:24 2025] Client 89 connected
+[Sat Nov  1 11:54:24 2025] Client 90 connected
+[Sat Nov  1 11:54:24 2025] Client 91 connected
+[Sat Nov  1 11:54:24 2025] Client 81 connected
+[Sat Nov  1 11:54:24 2025] Client 99 connected
+[Sat Nov  1 11:54:24 2025] [Sat Nov  1 11:54:24 2025] Client 94 connected
+[Sat Nov  1 11:54:24 2025] Client 95 connected
+Client 97 connected
+[Sat Nov  1 11:54:24 2025] Client 96 connected
+[Sat Nov  1 11:54:24 2025] Client 92 connected
+[Sat Nov  1 11:54:24 2025] Client 86 connected
+[Sat Nov  1 11:54:24 2025] Client 98 connected
+[Sat Nov  1 11:54:24 2025] Client 83 connected
+[Sat Nov  1 11:54:24 2025] [Sat Nov  1 11:54:24 2025] Client 93 connected
+Client 85 connected
+[Sat Nov  1 11:54:24 2025] Client 84 connected
+[Sat Nov  1 11:54:24 2025] Client 82 connected
+[Sat Nov  1 12:01:11 2025] Server shutting down...
+[Sat Nov  1 12:01:12 2025] Conversation directory created or exists
+[Sat Nov  1 12:01:12 2025] Loaded 6 users from user.txt
+[Sat Nov  1 12:01:12 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 12:01:12 2025] Server started
+[Sat Nov  1 12:01:12 2025] Shared memory initialized
+[Sat Nov  1 12:01:12 2025] Client 1 connected
+[Sat Nov  1 12:01:12 2025] Client 4 connected
+[Sat Nov  1 12:01:12 2025] Client 0 connected
+[Sat Nov  1 12:01:12 2025] Client 2 connected
+[Sat Nov  1 12:01:12 2025] Client 3 connected
+[Sat Nov  1 12:01:12 2025] Client 6 connected
+[Sat Nov  1 12:01:12 2025] Client 7 connected
+[Sat Nov  1 12:01:12 2025] Client 9 connected
+[Sat Nov  1 12:01:12 2025] Client 10 connected
+[Sat Nov  1 12:01:12 2025] Client 12 connected
+[Sat Nov  1 12:01:12 2025] Client 14 connected
+[Sat Nov  1 12:01:12 2025] Client 16 connected
+[Sat Nov  1 12:01:12 2025] Client 19 connected
+[Sat Nov  1 12:01:12 2025] Client 25 connected
+[Sat Nov  1 12:01:12 2025] Client 5 connected
+[Sat Nov  1 12:01:12 2025] Client 28 connected
+[Sat Nov  1 12:01:12 2025] Client 27 connected
+[Sat Nov  1 12:01:12 2025] Client 29 connected
+[Sat Nov  1 12:01:12 2025] Client 20 connected
+[Sat Nov  1 12:01:12 2025] Client 36 connected
+[Sat Nov  1 12:01:12 2025] Client 21 connected
+[Sat Nov  1 12:01:12 2025] Client 22 connected
+[Sat Nov  1 12:01:12 2025] Client 35 connected
+[Sat Nov  1 12:01:12 2025] Client 33 connected
+[Sat Nov  1 12:01:12 2025] Client 31 connected
+[Sat Nov  1 12:01:12 2025] Client 23 connected
+[Sat Nov  1 12:01:12 2025] Client 39 connected
+[Sat Nov  1 12:01:12 2025] Client 40 connected
+[Sat Nov  1 12:01:12 2025] Client 41 connected
+[Sat Nov  1 12:01:12 2025] Client 42 connected
+[Sat Nov  1 12:01:12 2025] Client 44 connected
+[Sat Nov  1 12:01:12 2025] Client 45 connected
+[Sat Nov  1 12:01:12 2025] Client 46 connected
+[Sat Nov  1 12:01:12 2025] Client 47 connected
+[Sat Nov  1 12:01:12 2025] Client 48 connected
+[Sat Nov  1 12:01:12 2025] Client 50 connected
+[Sat Nov  1 12:01:12 2025] Client 51 connected
+[Sat Nov  1 12:01:12 2025] Client 52 connected
+[Sat Nov  1 12:01:12 2025] Client 54 connected
+[Sat Nov  1 12:01:12 2025] Client 56 connected
+[Sat Nov  1 12:01:12 2025] Client 58 connected
+[Sat Nov  1 12:01:12 2025] Client 59 connected
+[Sat Nov  1 12:01:12 2025] Client 60 connected
+[Sat Nov  1 12:01:12 2025] Client 61 connected
+[Sat Nov  1 12:01:12 2025] Client 62 connected
+[Sat Nov  1 12:01:12 2025] Client 63 connected
+[Sat Nov  1 12:01:12 2025] Client 64 connected
+[Sat Nov  1 12:01:12 2025] Client 65 connected
+[Sat Nov  1 12:01:12 2025] Client 67 connected
+[Sat Nov  1 12:01:12 2025] Client 68 connected
+[Sat Nov  1 12:01:12 2025] Client 69 connected
+[Sat Nov  1 12:01:12 2025] Client 70 connected
+[Sat Nov  1 12:01:12 2025] Client 71 connected
+[Sat Nov  1 12:01:12 2025] Client 72 connected
+[Sat Nov  1 12:01:12 2025] Client 75 connected
+[Sat Nov  1 12:01:12 2025] Client 18 connected
+[Sat Nov  1 12:01:12 2025] Client 74 connected
+[Sat Nov  1 12:01:12 2025] Client 24 connected
+[Sat Nov  1 12:01:12 2025] Client 38 connected
+[Sat Nov  1 12:01:12 2025] [Sat Nov  1 12:01:12 2025] Client 43 connected
+[Sat Nov  1 12:01:12 2025] Client 49 connected
+[Sat Nov  1 12:01:12 2025] [Sat Nov  1 12:01:12 2025] Client 32 connected
+[Sat Nov  1 12:01:12 2025] Client 34 connected
+[Sat Nov  1 12:01:12 2025] Client 30 connected
+[Sat Nov  1 12:01:12 2025] Client 17 connected
+[Sat Nov  1 12:01:12 2025] Client 15 connected
+[Sat Nov  1 12:01:12 2025] Client 26 connected
+[Sat Nov  1 12:01:12 2025] Client 66 connected
+Client 73 connected
+Client 86 connected
+[Sat Nov  1 12:01:12 2025] Client 13 connected
+[Sat Nov  1 12:01:12 2025] Client 37 connected
+[Sat Nov  1 12:01:12 2025] Client 11 connected
+[Sat Nov  1 12:01:12 2025] Client 53 connected
+[Sat Nov  1 12:01:12 2025] Client 55 connected
+[Sat Nov  1 12:01:12 2025] Client 57 connected
+[Sat Nov  1 12:01:12 2025] Client 76 connected
+[Sat Nov  1 12:01:12 2025] Client 78 connected
+[Sat Nov  1 12:01:12 2025] Client 79 connected
+[Sat Nov  1 12:01:12 2025] Client 81 connected
+[Sat Nov  1 12:01:12 2025] Client 82 connected
+[Sat Nov  1 12:01:12 2025] Client 83 connected
+[Sat Nov  1 12:01:12 2025] Client 85 connected
+[Sat Nov  1 12:01:12 2025] Client 87 connected
+[Sat Nov  1 12:01:12 2025] Client 89 connected
+[Sat Nov  1 12:01:12 2025] Client 90 connected
+[Sat Nov  1 12:01:12 2025] Client 92 connected
+[Sat Nov  1 12:01:12 2025] Client 94 connected
+[Sat Nov  1 12:01:12 2025] Client 96 connected
+[Sat Nov  1 12:01:12 2025] Client 98 connected
+[Sat Nov  1 12:01:12 2025] Client 77 connected
+[Sat Nov  1 12:01:12 2025] Client 84 connected
+[Sat Nov  1 12:01:12 2025] Client 91 connected
+[Sat Nov  1 12:01:12 2025] Client 93 connected
+[Sat Nov  1 12:01:12 2025] Client 97 connected
+[Sat Nov  1 12:01:12 2025] Client 99 connected
+[Sat Nov  1 12:01:12 2025] Client 88 connected
+[Sat Nov  1 12:01:12 2025] Client 95 connected
+[Sat Nov  1 12:01:12 2025] Client 80 connected
+[Sat Nov  1 12:01:12 2025] Client 8 connected
+[Sat Nov  1 13:38:21 2025] Conversation directory created or exists
+[Sat Nov  1 13:38:21 2025] Loaded 6 users from user.txt
+[Sat Nov  1 13:38:21 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 13:38:21 2025] Server started
+[Sat Nov  1 13:38:21 2025] Shared memory initialized
+[Sat Nov  1 13:38:21 2025] Client 0 connected
+[Sat Nov  1 13:38:21 2025] Client 30 connected
+[Sat Nov  1 13:38:21 2025] Client 29 connected
+[Sat Nov  1 13:38:21 2025] Client 31 connected
+[Sat Nov  1 13:38:21 2025] Client 32 connected
+[Sat Nov  1 13:38:21 2025] Client 33 connected
+[Sat Nov  1 13:38:21 2025] Client 34 connected
+[Sat Nov  1 13:38:21 2025] Client 35 connected
+[Sat Nov  1 13:38:21 2025] Client 36 connected
+[Sat Nov  1 13:38:21 2025] Client 37 connected
+[Sat Nov  1 13:38:21 2025] Client 39 connected
+[Sat Nov  1 13:38:21 2025] Client 42 connected
+[Sat Nov  1 13:38:21 2025] Client 43 connected
+[Sat Nov  1 13:38:21 2025] Client 44 connected
+[Sat Nov  1 13:38:21 2025] Client 52 connected
+[Sat Nov  1 13:38:21 2025] Client 53 connected
+[Sat Nov  1 13:38:21 2025] Client 66 connected
+[Sat Nov  1 13:38:21 2025] Client 68 connected
+[Sat Nov  1 13:38:21 2025] Client 71 connected
+[Sat Nov  1 13:38:21 2025] Client 9 connected
+[Sat Nov  1 13:38:21 2025] Client 16 connected
+[Sat Nov  1 13:38:21 2025] Client 17 connected
+[Sat Nov  1 13:38:21 2025] Client 19 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 22 connected
+[Sat Nov  1 13:38:21 2025] Client 21 connected
+[Sat Nov  1 13:38:21 2025] Client 24 connected
+[Sat Nov  1 13:38:21 2025] Client 23 connected
+Client 10 connected
+[Sat Nov  1 13:38:21 2025] Client 26 connected
+[Sat Nov  1 13:38:21 2025] Client 27 connected
+[Sat Nov  1 13:38:21 2025] Client 28 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 40 connected
+[Sat Nov  1 13:38:21 2025] Client 45 connected
+[Sat Nov  1 13:38:21 2025] Client 46 connected
+Client 11 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 48 connected
+[Sat Nov  1 13:38:21 2025] Client 50 connected
+[Sat Nov  1 13:38:21 2025] Client 54 connected
+[Sat Nov  1 13:38:21 2025] Client 55 connected
+Client 12 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 56 connected
+Client 13 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 67 connected
+Client 2 connected
+[Sat Nov  1 13:38:21 2025] Client 69 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 70 connected
+Client 6 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 72 connected
+Client 4 connected
+[Sat Nov  1 13:38:21 2025] Client 57 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 18 connected
+Client 58 connected
+[Sat Nov  1 13:38:21 2025] Client 61 connected
+[Sat Nov  1 13:38:21 2025] Client 15 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 25 connected
+Client 14 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 74 connected
+[Sat Nov  1 13:38:21 2025] Client 75 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 38 connected
+[Sat Nov  1 13:38:21 2025] Client 49 connected
+[Sat Nov  1 13:38:21 2025] Client 8 connected
+[Sat Nov  1 13:38:21 2025] Client 3 connected
+[Sat Nov  1 13:38:21 2025] Client 5 connected
+[Sat Nov  1 13:38:21 2025] Client 73 connected
+[Sat Nov  1 13:38:21 2025] Client 41 connected
+[Sat Nov  1 13:38:21 2025] Client 51 connected
+[Sat Nov  1 13:38:21 2025] Client 7 connected
+[Sat Nov  1 13:38:21 2025] Client 20 connected
+[Sat Nov  1 13:38:21 2025] [Sat Nov  1 13:38:21 2025] Client 47 connected
+Client 1 connected
+Client 76 connected
+[Sat Nov  1 13:38:21 2025] Client 59 connected
+Client 60 connected
+[Sat Nov  1 13:38:21 2025] Client 77 connected
+[Sat Nov  1 13:38:21 2025] Client 78 connected
+[Sat Nov  1 13:38:21 2025] Client 62 connected
+[Sat Nov  1 13:38:21 2025] Client 65 connected
+[Sat Nov  1 13:38:21 2025] Client 64 connected
+[Sat Nov  1 13:38:21 2025] Client 63 connected
+[Sat Nov  1 13:38:21 2025] Client 98 connected
+[Sat Nov  1 13:38:21 2025] Client 96 connected
+[Sat Nov  1 13:38:21 2025] Client 97 connected
+[Sat Nov  1 13:38:21 2025] Client 79 connected
+[Sat Nov  1 13:38:21 2025] Client 99 connected
+[Sat Nov  1 13:38:21 2025] Client 95 connected
+[Sat Nov  1 13:38:21 2025] Client 94 connected
+[Sat Nov  1 13:38:21 2025] Client 93 connected
+[Sat Nov  1 13:38:21 2025] Client 92 connected
+[Sat Nov  1 13:38:21 2025] Client 91 connected
+[Sat Nov  1 13:38:21 2025] Client 80 connected
+[Sat Nov  1 13:38:21 2025] Client 85 connected
+[Sat Nov  1 13:38:21 2025] Client 86 connected
+[Sat Nov  1 13:38:21 2025] Client 87 connected
+[Sat Nov  1 13:38:21 2025] Client 88 connected
+[Sat Nov  1 13:38:21 2025] Client 89 connected
+[Sat Nov  1 13:38:21 2025] Client 90 connected
+[Sat Nov  1 13:38:21 2025] Client 84 connected
+[Sat Nov  1 13:38:21 2025] Client 83 connected
+[Sat Nov  1 13:38:21 2025] Client 82 connected
+[Sat Nov  1 13:38:21 2025] Client 81 connected
+[Sat Nov  1 13:38:34 2025] Login attempt: client_id=0, username=qa
+[Sat Nov  1 13:38:34 2025] qa logged in (client_id=0)
+[Sat Nov  1 13:39:11 2025] Received from qa: /menu
+[Sat Nov  1 13:39:27 2025] Received from qa: dasdasdasd
+[Sat Nov  1 13:39:27 2025] Broadcasting message from qa: dasdasdasd
+[Sat Nov  1 13:39:27 2025] qa broadcast: dasdasdasd
+[Sat Nov  1 13:40:06 2025] Received from qa: eva:1234
+[Sat Nov  1 13:40:06 2025] Broadcasting message from qa: eva:1234
+[Sat Nov  1 13:40:06 2025] qa broadcast: eva:1234
+[Sat Nov  1 13:40:42 2025] Received from qa: gasdasd
+[Sat Nov  1 13:40:42 2025] Broadcasting message from qa: gasdasd
+[Sat Nov  1 13:40:42 2025] qa broadcast: gasdasd
+[Sat Nov  1 13:40:44 2025] Received from qa: asdasfads
+[Sat Nov  1 13:40:44 2025] Broadcasting message from qa: asdasfads
+[Sat Nov  1 13:40:44 2025] qa broadcast: asdasfads
+[Sat Nov  1 13:40:46 2025] Received from qa: asdasd
+[Sat Nov  1 13:40:46 2025] Broadcasting message from qa: asdasd
+[Sat Nov  1 13:40:46 2025] qa broadcast: asdasd
+[Sat Nov  1 13:41:02 2025] Received from qa: /groups
+[Sat Nov  1 13:42:03 2025] Received from qa: /users
+[Sat Nov  1 13:42:37 2025] Received from qa: eva:1234
+[Sat Nov  1 13:42:37 2025] Broadcasting message from qa: eva:1234
+[Sat Nov  1 13:42:37 2025] qa broadcast: eva:1234
+[Sat Nov  1 13:43:35 2025] Received from qa: group2
+[Sat Nov  1 13:43:35 2025] Broadcasting message from qa: group2
+[Sat Nov  1 13:43:35 2025] qa broadcast: group2
+[Sat Nov  1 13:43:49 2025] Received from qa: aloo
+[Sat Nov  1 13:43:49 2025] Broadcasting message from qa: aloo
+[Sat Nov  1 13:43:49 2025] qa broadcast: aloo
+[Sat Nov  1 13:44:00 2025] Received from qa: mn co nhan duoc tn k
+[Sat Nov  1 13:44:00 2025] Broadcasting message from qa: mn co nhan duoc tn k
+[Sat Nov  1 13:44:00 2025] qa broadcast: mn co nhan duoc tn k
+[Sat Nov  1 13:44:15 2025] Received from qa: qa
+[Sat Nov  1 13:44:15 2025] Broadcasting message from qa: qa
+[Sat Nov  1 13:44:15 2025] qa broadcast: qa
+[Sat Nov  1 13:44:23 2025] Received from qa: |qa
+[Sat Nov  1 13:44:23 2025] Fetching conversation history for qa
+[Sat Nov  1 13:44:23 2025] Attempting to read conversation file: conversation/conversation_qa_qa.txt
+[Sat Nov  1 13:44:37 2025] Received from qa: /exit
+[Sat Nov  1 13:44:37 2025] qa disconnected
+[Sat Nov  1 13:48:39 2025] Server shutting down...
+[Sat Nov  1 14:23:14 2025] Conversation directory created or exists
+[Sat Nov  1 14:23:14 2025] Loaded 6 users from user.txt
+[Sat Nov  1 14:23:14 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 14:23:14 2025] Server started
+[Sat Nov  1 14:23:14 2025] Shared memory initialized
+[Sat Nov  1 14:23:14 2025] Client 2 connected
+[Sat Nov  1 14:23:14 2025] Client 1 connected
+[Sat Nov  1 14:23:14 2025] Client 8 connected
+[Sat Nov  1 14:23:14 2025] Client 6 connected
+[Sat Nov  1 14:23:14 2025] Client 4 connected
+[Sat Nov  1 14:23:14 2025] Client 10 connected
+[Sat Nov  1 14:23:14 2025] Client 11 connected
+[Sat Nov  1 14:23:14 2025] Client 15 connected
+[Sat Nov  1 14:23:14 2025] Client 3 connected
+[Sat Nov  1 14:23:14 2025] Client 5 connected
+[Sat Nov  1 14:23:14 2025] Client 17 connected
+[Sat Nov  1 14:23:14 2025] Client 14 connected
+[Sat Nov  1 14:23:14 2025] Client 18 connected
+[Sat Nov  1 14:23:14 2025] [Sat Nov  1 14:23:14 2025] Client 13 connected
+[Sat Nov  1 14:23:14 2025] Client 16 connected
+[Sat Nov  1 14:23:14 2025] Client 9 connected
+[Sat Nov  1 14:23:14 2025] Client 7 connected
+[Sat Nov  1 14:23:14 2025] Client 0 connected
+Client 12 connected
+[Sat Nov  1 14:23:14 2025] Client 19 connected
+[Sat Nov  1 14:23:14 2025] Client 20 connected
+[Sat Nov  1 14:23:14 2025] Client 21 connected
+[Sat Nov  1 14:23:14 2025] Client 22 connected
+[Sat Nov  1 14:23:14 2025] Client 23 connected
+[Sat Nov  1 14:23:14 2025] Client 24 connected
+[Sat Nov  1 14:23:14 2025] Client 25 connected
+[Sat Nov  1 14:23:14 2025] Client 26 connected
+[Sat Nov  1 14:23:14 2025] Client 27 connected
+[Sat Nov  1 14:23:14 2025] Client 28 connected
+[Sat Nov  1 14:23:14 2025] Client 29 connected
+[Sat Nov  1 14:23:14 2025] Client 30 connected
+[Sat Nov  1 14:23:14 2025] Client 31 connected
+[Sat Nov  1 14:23:14 2025] Client 32 connected
+[Sat Nov  1 14:23:14 2025] Client 33 connected
+[Sat Nov  1 14:23:14 2025] Client 34 connected
+[Sat Nov  1 14:23:14 2025] Client 35 connected
+[Sat Nov  1 14:23:14 2025] Client 36 connected
+[Sat Nov  1 14:23:14 2025] Client 37 connected
+[Sat Nov  1 14:23:14 2025] Client 38 connected
+[Sat Nov  1 14:23:14 2025] Client 39 connected
+[Sat Nov  1 14:23:14 2025] Client 40 connected
+[Sat Nov  1 14:23:14 2025] Client 41 connected
+[Sat Nov  1 14:23:14 2025] Client 42 connected
+[Sat Nov  1 14:23:14 2025] Client 43 connected
+[Sat Nov  1 14:23:14 2025] Client 44 connected
+[Sat Nov  1 14:23:14 2025] Client 45 connected
+[Sat Nov  1 14:23:14 2025] Client 47 connected
+[Sat Nov  1 14:23:14 2025] Client 48 connected
+[Sat Nov  1 14:23:14 2025] Client 49 connected
+[Sat Nov  1 14:23:14 2025] Client 50 connected
+[Sat Nov  1 14:23:14 2025] Client 51 connected
+[Sat Nov  1 14:23:14 2025] Client 52 connected
+[Sat Nov  1 14:23:14 2025] Client 53 connected
+[Sat Nov  1 14:23:14 2025] Client 54 connected
+[Sat Nov  1 14:23:14 2025] Client 55 connected
+[Sat Nov  1 14:23:14 2025] Client 56 connected
+[Sat Nov  1 14:23:14 2025] Client 57 connected
+[Sat Nov  1 14:23:14 2025] Client 58 connected
+[Sat Nov  1 14:23:14 2025] Client 59 connected
+[Sat Nov  1 14:23:14 2025] Client 60 connected
+[Sat Nov  1 14:23:14 2025] Client 61 connected
+[Sat Nov  1 14:23:14 2025] Client 62 connected
+[Sat Nov  1 14:23:14 2025] Client 63 connected
+[Sat Nov  1 14:23:14 2025] Client 64 connected
+[Sat Nov  1 14:23:14 2025] Client 65 connected
+[Sat Nov  1 14:23:14 2025] Client 66 connected
+[Sat Nov  1 14:23:14 2025] Client 67 connected
+[Sat Nov  1 14:23:14 2025] Client 68 connected
+[Sat Nov  1 14:23:14 2025] Client 69 connected
+[Sat Nov  1 14:23:14 2025] Client 70 connected
+[Sat Nov  1 14:23:14 2025] Client 71 connected
+[Sat Nov  1 14:23:14 2025] Client 72 connected
+[Sat Nov  1 14:23:14 2025] Client 73 connected
+[Sat Nov  1 14:23:14 2025] Client 74 connected
+[Sat Nov  1 14:23:14 2025] Client 75 connected
+[Sat Nov  1 14:23:14 2025] Client 76 connected
+[Sat Nov  1 14:23:14 2025] Client 77 connected
+[Sat Nov  1 14:23:14 2025] Client 78 connected
+[Sat Nov  1 14:23:14 2025] Client 79 connected
+[Sat Nov  1 14:23:14 2025] Client 80 connected
+[Sat Nov  1 14:23:14 2025] Client 81 connected
+[Sat Nov  1 14:23:14 2025] Client 82 connected
+[Sat Nov  1 14:23:14 2025] Client 83 connected
+[Sat Nov  1 14:23:14 2025] Client 84 connected
+[Sat Nov  1 14:23:14 2025] Client 85 connected
+[Sat Nov  1 14:23:14 2025] Client 86 connected
+[Sat Nov  1 14:23:14 2025] Client 87 connected
+[Sat Nov  1 14:23:14 2025] Client 88 connected
+[Sat Nov  1 14:23:14 2025] Client 89 connected
+[Sat Nov  1 14:23:14 2025] Client 90 connected
+[Sat Nov  1 14:23:14 2025] Client 91 connected
+[Sat Nov  1 14:23:14 2025] Client 92 connected
+[Sat Nov  1 14:23:14 2025] Client 93 connected
+[Sat Nov  1 14:23:14 2025] Client 94 connected
+[Sat Nov  1 14:23:14 2025] Client 95 connected
+[Sat Nov  1 14:23:14 2025] Client 96 connected
+[Sat Nov  1 14:23:14 2025] Client 97 connected
+[Sat Nov  1 14:23:14 2025] Client 98 connected
+[Sat Nov  1 14:23:14 2025] Client 46 connected
+[Sat Nov  1 14:23:14 2025] Client 99 connected
+[Sat Nov  1 14:23:32 2025] Login attempt: client_id=0, username=eva
+[Sat Nov  1 14:23:32 2025] eva logged in (client_id=0)
+[Sat Nov  1 14:23:48 2025] Login attempt: client_id=1, username=qa
+[Sat Nov  1 14:23:48 2025] qa logged in (client_id=1)
+[Sat Nov  1 14:24:03 2025] Login attempt: client_id=2, username=dasda
+[Sat Nov  1 14:28:38 2025] Conversation directory created or exists
+[Sat Nov  1 14:28:38 2025] Loaded 6 users from user.txt
+[Sat Nov  1 14:28:38 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 14:28:38 2025] Server started
+[Sat Nov  1 14:28:38 2025] Shared memory initialized
+[Sat Nov  1 14:28:38 2025] Client 2 connected
+[Sat Nov  1 14:28:38 2025] Client 22 connected
+[Sat Nov  1 14:28:38 2025] Client 4 connected
+[Sat Nov  1 14:28:38 2025] Client 16 connected
+[Sat Nov  1 14:28:38 2025] Client 3 connected
+[Sat Nov  1 14:28:38 2025] Client 17 connected
+[Sat Nov  1 14:28:38 2025] Client 12 connected
+[Sat Nov  1 14:28:38 2025] Client 13 connected
+[Sat Nov  1 14:28:38 2025] Client 14 connected
+[Sat Nov  1 14:28:38 2025] Client 15 connected
+[Sat Nov  1 14:28:38 2025] Client 33 connected
+[Sat Nov  1 14:28:38 2025] Client 5 connected
+[Sat Nov  1 14:28:38 2025] Client 6 connected
+[Sat Nov  1 14:28:38 2025] Client 29 connected
+[Sat Nov  1 14:28:38 2025] Client 28 connected
+[Sat Nov  1 14:28:38 2025] Client 7 connected
+[Sat Nov  1 14:28:38 2025] Client 26 connected
+[Sat Nov  1 14:28:38 2025] Client 25 connected
+[Sat Nov  1 14:28:38 2025] Client 27 connected
+[Sat Nov  1 14:28:38 2025] Client 24 connected
+[Sat Nov  1 14:28:38 2025] Client 35 connected
+[Sat Nov  1 14:28:38 2025] Client 1 connected
+[Sat Nov  1 14:28:38 2025] Client 8 connected
+[Sat Nov  1 14:28:38 2025] Client 9 connected
+[Sat Nov  1 14:28:38 2025] Client 10 connected
+[Sat Nov  1 14:28:38 2025] Client 11 connected
+[Sat Nov  1 14:28:38 2025] Client 23 connected
+[Sat Nov  1 14:28:38 2025] Client 34 connected
+[Sat Nov  1 14:28:38 2025] Client 19 connected
+[Sat Nov  1 14:28:38 2025] Client 20 connected
+[Sat Nov  1 14:28:38 2025] Client 21 connected
+[Sat Nov  1 14:28:38 2025] Client 30 connected
+[Sat Nov  1 14:28:38 2025] Client 18 connected
+[Sat Nov  1 14:28:38 2025] Client 31 connected
+[Sat Nov  1 14:28:38 2025] Client 0 connected
+[Sat Nov  1 14:28:38 2025] Client 36 connected
+[Sat Nov  1 14:28:38 2025] Client 32 connected
+[Sat Nov  1 14:28:38 2025] Client 37 connected
+[Sat Nov  1 14:28:38 2025] Client 38 connected
+[Sat Nov  1 14:28:38 2025] Client 39 connected
+[Sat Nov  1 14:28:38 2025] Client 40 connected
+[Sat Nov  1 14:28:38 2025] Client 41 connected
+[Sat Nov  1 14:28:38 2025] Client 42 connected
+[Sat Nov  1 14:28:38 2025] Client 43 connected
+[Sat Nov  1 14:28:38 2025] Client 44 connected
+[Sat Nov  1 14:28:38 2025] Client 45 connected
+[Sat Nov  1 14:28:38 2025] Client 46 connected
+[Sat Nov  1 14:28:38 2025] Client 47 connected
+[Sat Nov  1 14:28:38 2025] Client 48 connected
+[Sat Nov  1 14:28:38 2025] Client 49 connected
+[Sat Nov  1 14:28:38 2025] Client 50 connected
+[Sat Nov  1 14:28:38 2025] Client 51 connected
+[Sat Nov  1 14:28:38 2025] Client 52 connected
+[Sat Nov  1 14:28:38 2025] Client 53 connected
+[Sat Nov  1 14:28:38 2025] Client 54 connected
+[Sat Nov  1 14:28:38 2025] Client 55 connected
+[Sat Nov  1 14:28:38 2025] Client 56 connected
+[Sat Nov  1 14:28:38 2025] Client 57 connected
+[Sat Nov  1 14:28:38 2025] Client 59 connected
+[Sat Nov  1 14:28:38 2025] Client 60 connected
+[Sat Nov  1 14:28:38 2025] Client 61 connected
+[Sat Nov  1 14:28:38 2025] Client 58 connected
+[Sat Nov  1 14:28:38 2025] Client 63 connected
+[Sat Nov  1 14:28:38 2025] Client 64 connected
+[Sat Nov  1 14:28:38 2025] Client 65 connected
+[Sat Nov  1 14:28:38 2025] Client 66 connected
+[Sat Nov  1 14:28:38 2025] Client 67 connected
+[Sat Nov  1 14:28:38 2025] Client 68 connected
+[Sat Nov  1 14:28:38 2025] Client 69 connected
+[Sat Nov  1 14:28:38 2025] Client 70 connected
+[Sat Nov  1 14:28:38 2025] Client 71 connected
+[Sat Nov  1 14:28:38 2025] Client 72 connected
+[Sat Nov  1 14:28:38 2025] Client 73 connected
+[Sat Nov  1 14:28:38 2025] Client 74 connected
+[Sat Nov  1 14:28:38 2025] Client 75 connected
+[Sat Nov  1 14:28:38 2025] Client 76 connected
+[Sat Nov  1 14:28:38 2025] Client 77 connected
+[Sat Nov  1 14:28:38 2025] Client 78 connected
+[Sat Nov  1 14:28:38 2025] Client 79 connected
+[Sat Nov  1 14:28:38 2025] Client 80 connected
+[Sat Nov  1 14:28:38 2025] Client 81 connected
+[Sat Nov  1 14:28:38 2025] Client 82 connected
+[Sat Nov  1 14:28:38 2025] Client 83 connected
+[Sat Nov  1 14:28:38 2025] Client 84 connected
+[Sat Nov  1 14:28:38 2025] Client 85 connected
+[Sat Nov  1 14:28:38 2025] Client 86 connected
+[Sat Nov  1 14:28:38 2025] Client 87 connected
+[Sat Nov  1 14:28:38 2025] Client 88 connected
+[Sat Nov  1 14:28:38 2025] Client 89 connected
+[Sat Nov  1 14:28:38 2025] Client 90 connected
+[Sat Nov  1 14:28:38 2025] Client 91 connected
+[Sat Nov  1 14:28:38 2025] Client 92 connected
+[Sat Nov  1 14:28:38 2025] Client 93 connected
+[Sat Nov  1 14:28:38 2025] Client 94 connected
+[Sat Nov  1 14:28:38 2025] Client 95 connected
+[Sat Nov  1 14:28:38 2025] Client 62 connected
+[Sat Nov  1 14:28:38 2025] Client 98 connected
+[Sat Nov  1 14:28:38 2025] Client 99 connected
+[Sat Nov  1 14:28:38 2025] Client 97 connected
+[Sat Nov  1 14:28:38 2025] Client 96 connected
+[Sat Nov  1 14:28:58 2025] Login attempt: client_id=0, username=eva
+[Sat Nov  1 14:28:58 2025] eva logged in (client_id=0)
+[Sat Nov  1 14:29:17 2025] Login attempt: client_id=1, username=bob
+[Sat Nov  1 14:29:17 2025] bob logged in (client_id=1)
+[Sat Nov  1 14:29:30 2025] Login attempt: client_id=2, username=qa
+[Sat Nov  1 14:29:30 2025] qa logged in (client_id=2)
+[Sat Nov  1 14:29:40 2025] Login attempt: client_id=3, username=asd
+[Sat Nov  1 14:29:41 2025] Client 3 login failed, slot reset
+[Sat Nov  1 14:31:41 2025] Conversation directory created or exists
+[Sat Nov  1 14:31:41 2025] Loaded 6 users from user.txt
+[Sat Nov  1 14:31:41 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 14:31:41 2025] Server started
+[Sat Nov  1 14:31:41 2025] Shared memory initialized
+[Sat Nov  1 14:31:41 2025] Client 1 connected
+[Sat Nov  1 14:31:41 2025] Client 11 connected
+[Sat Nov  1 14:31:41 2025] Client 2 connected
+[Sat Nov  1 14:31:41 2025] Client 20 connected
+[Sat Nov  1 14:31:41 2025] Client 21 connected
+[Sat Nov  1 14:31:41 2025] Client 12 connected
+[Sat Nov  1 14:31:41 2025] Client 3 connected
+[Sat Nov  1 14:31:41 2025] Client 0 connected
+[Sat Nov  1 14:31:41 2025] Client 33 connected
+[Sat Nov  1 14:31:41 2025] Client 18 connected
+[Sat Nov  1 14:31:41 2025] Client 8 connected
+[Sat Nov  1 14:31:41 2025] Client 10 connected
+[Sat Nov  1 14:31:41 2025] Client 9 connected
+[Sat Nov  1 14:31:41 2025] Client 7 connected
+[Sat Nov  1 14:31:41 2025] Client 6 connected
+[Sat Nov  1 14:31:41 2025] Client 5 connected
+[Sat Nov  1 14:31:41 2025] Client 4 connected
+[Sat Nov  1 14:31:41 2025] Client 19 connected
+[Sat Nov  1 14:31:41 2025] Client 30 connected
+[Sat Nov  1 14:31:41 2025] Client 43 connected
+[Sat Nov  1 14:31:41 2025] Client 13 connected
+[Sat Nov  1 14:31:41 2025] Client 16 connected
+[Sat Nov  1 14:31:41 2025] Client 14 connected
+[Sat Nov  1 14:31:41 2025] Client 17 connected
+[Sat Nov  1 14:31:41 2025] Client 23 connected
+[] Client 25 connected
+[Sat Nov  1 14:31:41 2025] Client 27 connected
+[Sat Nov  1 14:31:41 2025] Client 28 connected
+[Sat Nov  1 14:31:41 2025] Client 24 connected
+[Sat Nov  1 14:31:41 2025] Client 26 connected
+[Sat Nov  1 14:31:41 2025] Client 22 connected
+[Sat Nov  1 14:31:41 2025] Client 45 connected
+[Sat Nov  1 14:31:41 2025] Client 46 connected
+[Sat Nov  1 14:31:41 2025] Client 49 connected
+[Sat Nov  1 14:31:41 2025] Client 50 connected
+[Sat Nov  1 14:31:41 2025] Client 52 connected
+[Sat Nov  1 14:31:41 2025] Client 54 connected
+[Sat Nov  1 14:31:41 2025] Client 56 connected
+[Sat Nov  1 14:31:41 2025] Client 57 connected
+[Sat Nov  1 14:31:41 2025] Client 58 connected
+[Sat Nov  1 14:31:41 2025] Client 60 connected
+[Sat Nov  1 14:31:41 2025] Client 61 connected
+[Sat Nov  1 14:31:41 2025] Client 62 connected
+[Sat Nov  1 14:31:41 2025] Client 63 connected
+[Sat Nov  1 14:31:41 2025] Client 64 connected
+[Sat Nov  1 14:31:41 2025] Client 65 connected
+[Sat Nov  1 14:31:41 2025] Client 66 connected
+[Sat Nov  1 14:31:41 2025] Client 67 connected
+[Sat Nov  1 14:31:41 2025] Client 68 connected
+[Sat Nov  1 14:31:41 2025] Client 69 connected
+[Sat Nov  1 14:31:41 2025] Client 74 connected
+[Sat Nov  1 14:31:41 2025] Client 75 connected
+[Sat Nov  1 14:31:41 2025] Client 76 connected
+[Sat Nov  1 14:31:41 2025] Client 77 connected
+[Sat Nov  1 14:31:41 2025] Client 78 connected
+[Sat Nov  1 14:31:41 2025] Client 79 connected
+[Sat Nov  1 14:31:41 2025] Client 80 connected
+[Sat Nov  1 14:31:41 2025] Client 82 connected
+[Sat Nov  1 14:31:41 2025] Client 83 connected
+[Sat Nov  1 14:31:41 2025] Client 29 connected
+[Sat Nov  1 14:31:41 2025] Client 31 connected
+[Sat Nov  1 14:31:41 2025] Client 32 connected
+[] Client 44 connected
+[] [Sat Nov  1 14:31:41 2025] Client 37 connected
+[Sat Nov  1 14:31:41 2025] Client 47 connected
+[Sat Nov  1 14:31:41 2025] Client 39 connected
+[Sat Nov  1 14:31:41 2025] Client 40 connected
+[Sat Nov  1 14:31:41 2025] Client 59 connected
+[Sat Nov  1 14:31:41 2025] Client 41 connected
+[Sat Nov  1 14:31:41 2025] [Sat Nov  1 14:31:41 2025] Client 71 connected
+[Sat Nov  1 14:31:41 2025] Client 42 connected
+Client 35 connected
+[Sat Nov  1 14:31:41 2025] Client 38 connected
+Client 36 connected
+[Sat Nov  1 14:31:41 2025] Client 81 connected
+[Sat Nov  1 14:31:41 2025] Client 72 connected
+[Sat Nov  1 14:31:41 2025] Client 15 connected
+[Sat Nov  1 14:31:41 2025] Client 51 connected
+[Sat Nov  1 14:31:41 2025] Client 34 connected
+[Sat Nov  1 14:31:41 2025] Client 55 connected
+[Sat Nov  1 14:31:41 2025] Client 53 connected
+[Sat Nov  1 14:31:41 2025] Client 70 connected
+[Sat Nov  1 14:31:41 2025] Client 73 connected
+[Sat Nov  1 14:31:41 2025] Client 48 connected
+[Sat Nov  1 14:31:41 2025] Client 84 connected
+[Sat Nov  1 14:31:41 2025] Client 85 connected
+[Sat Nov  1 14:31:41 2025] Client 86 connected
+[Sat Nov  1 14:31:41 2025] Client 87 connected
+[Sat Nov  1 14:31:41 2025] Client 88 connected
+[Sat Nov  1 14:31:41 2025] Client 89 connected
+[Sat Nov  1 14:31:41 2025] Client 90 connected
+[Sat Nov  1 14:31:41 2025] Client 91 connected
+[Sat Nov  1 14:31:41 2025] Client 92 connected
+[Sat Nov  1 14:31:41 2025] Client 93 connected
+[Sat Nov  1 14:31:41 2025] Client 94 connected
+[Sat Nov  1 14:31:41 2025] Client 95 connected
+[Sat Nov  1 14:31:41 2025] Client 98 connected
+[Sat Nov  1 14:31:41 2025] Client 97 connected
+[Sat Nov  1 14:31:41 2025] Client 96 connected
+[Sat Nov  1 14:31:41 2025] Client 99 connected
+[Sat Nov  1 14:31:59 2025] Login attempt: client_id=0, username=bob
+[Sat Nov  1 14:31:59 2025] bob logged in (client_id=0)
+[Sat Nov  1 14:32:06 2025] Login attempt: client_id=1, username=asds
+[Sat Nov  1 14:32:06 2025] Client 1 login failed, slot reset
+[Sat Nov  1 14:34:29 2025] Server shutting down...
+[Sat Nov  1 14:35:12 2025] Conversation directory created or exists
+[Sat Nov  1 14:35:12 2025] Loaded 6 users from user.txt
+[Sat Nov  1 14:35:12 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 14:35:12 2025] Server started
+[Sat Nov  1 14:35:12 2025] Shared memory initialized
+[Sat Nov  1 14:35:12 2025] Client 0 connected
+[Sat Nov  1 14:35:12 2025] Client 1 connected
+[Sat Nov  1 14:35:12 2025] Client 2 connected
+[Sat Nov  1 14:35:12 2025] Client 3 connected
+[Sat Nov  1 14:35:12 2025] Client 4 connected
+[Sat Nov  1 14:35:12 2025] Client 5 connected
+[Sat Nov  1 14:35:12 2025] Client 7 connected
+[Sat Nov  1 14:35:12 2025] Client 8 connected
+[Sat Nov  1 14:35:12 2025] Client 9 connected
+[Sat Nov  1 14:35:12 2025] Client 11 connected
+[Sat Nov  1 14:35:12 2025] Client 12 connected
+[Sat Nov  1 14:35:12 2025] Client 13 connected
+[Sat Nov  1 14:35:12 2025] Client 14 connected
+[Sat Nov  1 14:35:12 2025] Client 15 connected
+[Sat Nov  1 14:35:12 2025] Client 17 connected
+[Sat Nov  1 14:35:12 2025] Client 18 connected
+[Sat Nov  1 14:35:12 2025] Client 19 connected
+[Sat Nov  1 14:35:12 2025] Client 20 connected
+[Sat Nov  1 14:35:12 2025] Client 21 connected
+[Sat Nov  1 14:35:12 2025] Client 22 connected
+[Sat Nov  1 14:35:12 2025] Client 23 connected
+[Sat Nov  1 14:35:12 2025] Client 24 connected
+[Sat Nov  1 14:35:12 2025] Client 25 connected
+[Sat Nov  1 14:35:12 2025] Client 26 connected
+[Sat Nov  1 14:35:12 2025] Client 27 connected
+[Sat Nov  1 14:35:12 2025] Client 28 connected
+[Sat Nov  1 14:35:12 2025] Client 29 connected
+[Sat Nov  1 14:35:12 2025] Client 30 connected
+[Sat Nov  1 14:35:12 2025] Client 31 connected
+[Sat Nov  1 14:35:12 2025] Client 32 connected
+[Sat Nov  1 14:35:12 2025] Client 33 connected
+[Sat Nov  1 14:35:12 2025] Client 34 connected
+[Sat Nov  1 14:35:12 2025] Client 35 connected
+[Sat Nov  1 14:35:12 2025] Client 36 connected
+[Sat Nov  1 14:35:12 2025] Client 37 connected
+[Sat Nov  1 14:35:12 2025] Client 38 connected
+[Sat Nov  1 14:35:12 2025] Client 39 connected
+[Sat Nov  1 14:35:12 2025] Client 40 connected
+[Sat Nov  1 14:35:12 2025] Client 41 connected
+[Sat Nov  1 14:35:12 2025] Client 42 connected
+[Sat Nov  1 14:35:12 2025] Client 43 connected
+[Sat Nov  1 14:35:12 2025] Client 44 connected
+[Sat Nov  1 14:35:12 2025] Client 45 connected
+[Sat Nov  1 14:35:12 2025] Client 46 connected
+[Sat Nov  1 14:35:12 2025] Client 47 connected
+[Sat Nov  1 14:35:12 2025] Client 48 connected
+[Sat Nov  1 14:35:12 2025] Client 49 connected
+[Sat Nov  1 14:35:12 2025] Client 50 connected
+[Sat Nov  1 14:35:12 2025] Client 51 connected
+[Sat Nov  1 14:35:12 2025] Client 52 connected
+[Sat Nov  1 14:35:12 2025] Client 53 connected
+[Sat Nov  1 14:35:12 2025] Client 54 connected
+[Sat Nov  1 14:35:12 2025] Client 55 connected
+[Sat Nov  1 14:35:12 2025] Client 57 connected
+[Sat Nov  1 14:35:12 2025] Client 56 connected
+[Sat Nov  1 14:35:12 2025] Client 16 connected
+[Sat Nov  1 14:35:12 2025] Client 58 connected
+[Sat Nov  1 14:35:12 2025] Client 59 connected
+[Sat Nov  1 14:35:12 2025] Client 60 connected
+[Sat Nov  1 14:35:12 2025] Client 61 connected
+[Sat Nov  1 14:35:12 2025] Client 62 connected
+[Sat Nov  1 14:35:12 2025] Client 63 connected
+[Sat Nov  1 14:35:12 2025] Client 64 connected
+[Sat Nov  1 14:35:12 2025] Client 65 connected
+[Sat Nov  1 14:35:12 2025] Client 66 connected
+[Sat Nov  1 14:35:12 2025] Client 67 connected
+[Sat Nov  1 14:35:12 2025] Client 68 connected
+[Sat Nov  1 14:35:12 2025] Client 69 connected
+[Sat Nov  1 14:35:12 2025] Client 70 connected
+[Sat Nov  1 14:35:12 2025] Client 71 connected
+[Sat Nov  1 14:35:12 2025] Client 72 connected
+[Sat Nov  1 14:35:12 2025] Client 73 connected
+[Sat Nov  1 14:35:12 2025] Client 74 connected
+[Sat Nov  1 14:35:12 2025] Client 75 connected
+[Sat Nov  1 14:35:12 2025] Client 76 connected
+[Sat Nov  1 14:35:12 2025] Client 77 connected
+[Sat Nov  1 14:35:12 2025] Client 78 connected
+[Sat Nov  1 14:35:12 2025] Client 79 connected
+[Sat Nov  1 14:35:12 2025] Client 80 connected
+[Sat Nov  1 14:35:12 2025] Client 81 connected
+[Sat Nov  1 14:35:12 2025] Client 82 connected
+[Sat Nov  1 14:35:12 2025] Client 83 connected
+[Sat Nov  1 14:35:12 2025] Client 10 connected
+[Sat Nov  1 14:35:12 2025] Client 84 connected
+[Sat Nov  1 14:35:12 2025] Client 85 connected
+[Sat Nov  1 14:35:12 2025] Client 86 connected
+[Sat Nov  1 14:35:12 2025] Client 87 connected
+[Sat Nov  1 14:35:12 2025] Client 88 connected
+[Sat Nov  1 14:35:12 2025] Client 89 connected
+[Sat Nov  1 14:35:12 2025] Client 90 connected
+[Sat Nov  1 14:35:12 2025] Client 6 connected
+[Sat Nov  1 14:35:12 2025] Client 98 connected
+[Sat Nov  1 14:35:12 2025] Client 99 connected
+[Sat Nov  1 14:35:12 2025] Client 97 connected
+[Sat Nov  1 14:35:12 2025] Client 96 connected
+[Sat Nov  1 14:35:12 2025] Client 95 connected
+[Sat Nov  1 14:35:12 2025] Client 94 connected
+[Sat Nov  1 14:35:12 2025] Client 93 connected
+[Sat Nov  1 14:35:12 2025] Client 92 connected
+[Sat Nov  1 14:35:12 2025] Client 91 connected
+[Sat Nov  1 14:35:27 2025] Login attempt: client_id=0, username=bob
+[Sat Nov  1 14:35:27 2025] bob logged in (client_id=0)
+[Sat Nov  1 14:35:37 2025] Login attempt: client_id=1, username=qa
+[Sat Nov  1 14:35:37 2025] qa logged in (client_id=1)
+[Sat Nov  1 14:39:12 2025] Received from bob: /qa hello qa!
+[Sat Nov  1 14:39:12 2025] Parsed command from bob: target=qa, msg='hello qa!'
+[Sat Nov  1 14:39:12 2025] Sending private message to qa: hello qa!
+[Sat Nov  1 14:39:12 2025] Saved conversation to conversation/conversation_bob_qa.txt: bob: hello qa!
+[Sat Nov  1 14:39:12 2025] bob → qa: hello qa!
+[Sat Nov  1 14:39:35 2025] Received from bob: hello qa!
+[Sat Nov  1 14:39:35 2025] Broadcasting message from bob: hello qa!
+[Sat Nov  1 14:39:35 2025] bob broadcast: hello qa!
+[Sat Nov  1 14:40:28 2025] Received from bob: /qa how are you
+[Sat Nov  1 14:40:28 2025] Parsed command from bob: target=qa, msg='how are you'
+[Sat Nov  1 14:40:28 2025] Sending private message to qa: how are you
+[Sat Nov  1 14:40:28 2025] Saved conversation to conversation/conversation_bob_qa.txt: bob: how are you
+[Sat Nov  1 14:40:28 2025] bob → qa: how are you
+[Sat Nov  1 14:40:50 2025] Received from qa: /bob so so
+[Sat Nov  1 14:40:50 2025] Parsed command from qa: target=bob, msg='so so'
+[Sat Nov  1 14:40:50 2025] Sending private message to bob: so so
+[Sat Nov  1 14:40:50 2025] Saved conversation to conversation/conversation_bob_qa.txt: qa: so so
+[Sat Nov  1 14:40:50 2025] qa → bob: so so
+[Sat Nov  1 14:41:29 2025] Received from qa: /users
+[Sat Nov  1 14:41:42 2025] Received from qa: /groups
+[Sat Nov  1 14:42:27 2025] Received from qa: |group2 hi everyone
+[Sat Nov  1 14:42:27 2025] Fetching conversation history for group2 hi everyone
+[Sat Nov  1 14:42:27 2025] Attempting to read conversation file: conversation/conversation_group2 hi everyone_qa.txt
+[Sat Nov  1 14:45:09 2025] Received from qa: / group2 - QA_Team
+[Sat Nov  1 14:45:09 2025] Parsed command from qa: target=, msg='group2 - QA_Team'
+[Sat Nov  1 14:45:09 2025] Invalid target: 
+[Sat Nov  1 14:45:16 2025] Received from qa: |group2 - QA_Team
+[Sat Nov  1 14:45:16 2025] Fetching conversation history for group2 - QA_Team
+[Sat Nov  1 14:45:16 2025] Attempting to read conversation file: conversation/conversation_group2 - QA_Team_qa.txt
+[Sat Nov  1 14:45:33 2025] Received from qa: /group2 - QA_Team
+[Sat Nov  1 14:45:33 2025] Parsed command from qa: target=group2, msg='- QA_Team'
+[Sat Nov  1 14:45:33 2025] Sending group message to group2: - QA_Team
+[Sat Nov  1 14:45:33 2025] Saved conversation to conversation/conversation_group2.txt: qa: - QA_Team
+[Sat Nov  1 14:45:33 2025] qa → GROUP group2: - QA_Team
+[Sat Nov  1 14:45:54 2025] Received from qa: hi everyone
+[Sat Nov  1 14:45:54 2025] Broadcasting message from qa: hi everyone
+[Sat Nov  1 14:45:54 2025] qa broadcast: hi everyone
+[Sat Nov  1 14:47:11 2025] Received from bob: /group2 my name is qa
+[Sat Nov  1 14:47:11 2025] Parsed command from bob: target=group2, msg='my name is qa'
+[Sat Nov  1 14:47:11 2025] Invalid target: group2
+[Sat Nov  1 14:47:16 2025] Received from bob: /group2 - QA_Team
+[Sat Nov  1 14:47:16 2025] Parsed command from bob: target=group2, msg='- QA_Team'
+[Sat Nov  1 14:47:16 2025] Invalid target: group2
+[Sat Nov  1 14:47:49 2025] Received from qa: my name is qa
+[Sat Nov  1 14:47:49 2025] Broadcasting message from qa: my name is qa
+[Sat Nov  1 14:47:49 2025] qa broadcast: my name is qa
+[Sat Nov  1 14:48:35 2025] Received from qa: |group2 - QA_Team
+[Sat Nov  1 14:48:35 2025] Fetching conversation history for group2 - QA_Team
+[Sat Nov  1 14:48:35 2025] Attempting to read conversation file: conversation/conversation_group2 - QA_Team_qa.txt
+[Sat Nov  1 14:48:42 2025] Received from qa: /|group2 - QA_Team
+[Sat Nov  1 14:48:42 2025] Parsed command from qa: target=|group2, msg='- QA_Team'
+[Sat Nov  1 14:48:42 2025] Invalid target: |group2
+[Sat Nov  1 14:49:23 2025] Received from qa: /group2 - QA_Team hi everyone
+[Sat Nov  1 14:49:23 2025] Parsed command from qa: target=group2, msg='- QA_Team hi everyone'
+[Sat Nov  1 14:49:23 2025] Sending group message to group2: - QA_Team hi everyone
+[Sat Nov  1 14:49:23 2025] Saved conversation to conversation/conversation_group2.txt: qa: - QA_Team hi everyone
+[Sat Nov  1 14:49:23 2025] qa → GROUP group2: - QA_Team hi everyone
+[Sat Nov  1 14:51:26 2025] Received from qa: /group2 - QA_team こんにちは
+[Sat Nov  1 14:51:26 2025] Parsed command from qa: target=group2, msg='- QA_team こんにちは'
+[Sat Nov  1 14:51:26 2025] Sending group message to group2: - QA_team こんにちは
+[Sat Nov  1 14:51:26 2025] Saved conversation to conversation/conversation_group2.txt: qa: - QA_team こんにちは
+[Sat Nov  1 14:51:26 2025] qa → GROUP group2: - QA_team こんにちは
+[Sat Nov  1 14:55:57 2025] Login attempt: client_id=2, username=eva
+[Sat Nov  1 14:55:57 2025] eva logged in (client_id=2)
+[Sat Nov  1 14:56:13 2025] Received from eva: /groups
+[Sat Nov  1 14:56:23 2025] Received from eva: /group2 - QA_Team
+[Sat Nov  1 14:56:23 2025] Parsed command from eva: target=group2, msg='- QA_Team'
+[Sat Nov  1 14:56:23 2025] Sending group message to group2: - QA_Team
+[Sat Nov  1 14:56:23 2025] Saved conversation to conversation/conversation_group2.txt: eva: - QA_Team
+[Sat Nov  1 14:56:23 2025] eva → GROUP group2: - QA_Team
+[Sat Nov  1 14:56:39 2025] Received from eva: konicucga
+[Sat Nov  1 14:56:39 2025] Broadcasting message from eva: konicucga
+[Sat Nov  1 14:56:39 2025] eva broadcast: konicucga
+[Sat Nov  1 14:56:53 2025] Received from eva: hi mn hi
+[Sat Nov  1 14:56:53 2025] Broadcasting message from eva: hi mn hi
+[Sat Nov  1 14:56:53 2025] eva broadcast: hi mn hi
+[Sat Nov  1 15:13:32 2025] Login attempt: client_id=3, username=������
+[Sat Nov  1 15:13:33 2025] Client 3 login failed, slot reset
+[Sat Nov  1 15:42:51 2025] Conversation directory created or exists
+[Sat Nov  1 15:42:51 2025] Loaded 6 users from user.txt
+[Sat Nov  1 15:42:51 2025] Loaded 5 groups from group.txt
+[Sat Nov  1 15:42:51 2025] Server started
+[Sat Nov  1 15:42:51 2025] Shared memory initialized
+[Sat Nov  1 15:42:51 2025] Client 2 connected
+[Sat Nov  1 15:42:51 2025] Client 3 connected
+[Sat Nov  1 15:42:51 2025] Client 4 connected
+[Sat Nov  1 15:42:51 2025] Client 5 connected
+[Sat Nov  1 15:42:51 2025] Client 6 connected
+[Sat Nov  1 15:42:51 2025] Client 12 connected
+[Sat Nov  1 15:42:51 2025] Client 10 connected
+[Sat Nov  1 15:42:51 2025] Client 23 connected
+[Sat Nov  1 15:42:51 2025] Client 27 connected
+[Sat Nov  1 15:42:51 2025] Client 9 connected
+[Sat Nov  1 15:42:51 2025] Client 30 connected
+[Sat Nov  1 15:42:51 2025] Client 31 connected
+[Sat Nov  1 15:42:51 2025] Client 32 connected
+[Sat Nov  1 15:42:51 2025] Client 62 connected
+[Sat Nov  1 15:42:51 2025] Client 42 connected
+[Sat Nov  1 15:42:51 2025] Client 0 connected
+[Sat Nov  1 15:42:51 2025] Client 59 connected
+[Sat Nov  1 15:42:51 2025] Client 48 connected
+[Sat Nov  1 15:42:51 2025] Client 47 connected
+[Sat Nov  1 15:42:51 2025] Client 14 connected
+[Sat Nov  1 15:42:51 2025] Client 15 connected
+[Sat Nov  1 15:42:51 2025] Client 16 connected
+[Sat Nov  1 15:42:51 2025] Client 17 connected
+[Sat Nov  1 15:42:51 2025] Client 18 connected
+[Sat Nov  1 15:42:51 2025] Client 19 connected
+[Sat Nov  1 15:42:51 2025] Client 26 connected
+[Sat Nov  1 15:42:51 2025] Client 33 connected
+[Sat Nov  1 15:42:51 2025] Client 1 connected
+[Sat Nov  1 15:42:51 2025] Client 38 connected
+[Sat Nov  1 15:42:51 2025] Client 41 connected
+[Sat Nov  1 15:42:51 2025] Client 46 connected
+[Sat Nov  1 15:42:51 2025] Client 39 connected
+[Sat Nov  1 15:42:51 2025] Client 40 connected
+[Sat Nov  1 15:42:51 2025] Client 43 connected
+[Sat Nov  1 15:42:51 2025] Client 44 connected
+[Sat Nov  1 15:42:51 2025] Client 45 connected
+[Sat Nov  1 15:42:51 2025] Client 20 connected
+[] Client 13 connected
+[Sat Nov  1 15:42:51 2025] Client 25 connected
+[Sat Nov  1 15:42:51 2025] Client 21 connected
+[Sat Nov  1 15:42:51 2025] Client 28 connected
+[Sat Nov  1 15:42:51 2025] Client 24 connected
+[Sat Nov  1 15:42:51 2025] Client 22 connected
+[Sat Nov  1 15:42:51 2025] Client 11 connected
+[Sat Nov  1 15:42:51 2025] Client 29 connected
+[Sat Nov  1 15:42:51 2025] Client 63 connected
+[Sat Nov  1 15:42:51 2025] Client 34 connected
+[Sat Nov  1 15:42:51 2025] Client 64 connected
+[Sat Nov  1 15:42:51 2025] Client 36 connected
+[Sat Nov  1 15:42:51 2025] Client 65 connected
+[Sat Nov  1 15:42:51 2025] Client 8 connected
+[Sat Nov  1 15:42:51 2025] Client 35 connected
+[Sat Nov  1 15:42:51 2025] Client 37 connected
+[Sat Nov  1 15:42:51 2025] Client 50 connected
+[Sat Nov  1 15:42:51 2025] Client 51 connected
+[Sat Nov  1 15:42:51 2025] Client 52 connected
+[Sat Nov  1 15:42:51 2025] Client 53 connected
+[Sat Nov  1 15:42:51 2025] Client 49 connected
+[Sat Nov  1 15:42:51 2025] Client 57 connected
+[Sat Nov  1 15:42:51 2025] Client 58 connected
+[Sat Nov  1 15:42:51 2025] Client 7 connected
+[Sat Nov  1 15:42:51 2025] Client 55 connected
+[Sat Nov  1 15:42:51 2025] Client 66 connected
+[Sat Nov  1 15:42:51 2025] Client 54 connected
+[Sat Nov  1 15:42:51 2025] Client 56 connected
+[Sat Nov  1 15:42:51 2025] Client 60 connected
+[Sat Nov  1 15:42:51 2025] Client 61 connected
+[Sat Nov  1 15:42:51 2025] Client 67 connected
+[Sat Nov  1 15:42:51 2025] Client 69 connected
+[Sat Nov  1 15:42:51 2025] Client 70 connected
+[Sat Nov  1 15:42:51 2025] Client 71 connected
+[Sat Nov  1 15:42:51 2025] Client 72 connected
+[Sat Nov  1 15:42:51 2025] Client 73 connected
+[Sat Nov  1 15:42:51 2025] Client 74 connected
+[Sat Nov  1 15:42:51 2025] Client 75 connected
+[Sat Nov  1 15:42:51 2025] Client 76 connected
+[Sat Nov  1 15:42:51 2025] Client 77 connected
+[Sat Nov  1 15:42:51 2025] Client 78 connected
+[Sat Nov  1 15:42:51 2025] Client 79 connected
+[Sat Nov  1 15:42:51 2025] Client 80 connected
+[Sat Nov  1 15:42:51 2025] Client 81 connected
+[Sat Nov  1 15:42:51 2025] Client 82 connected
+[Sat Nov  1 15:42:51 2025] Client 83 connected
+[Sat Nov  1 15:42:51 2025] Client 84 connected
+[Sat Nov  1 15:42:51 2025] Client 85 connected
+[Sat Nov  1 15:42:51 2025] Client 86 connected
+[Sat Nov  1 15:42:51 2025] Client 68 connected
+[Sat Nov  1 15:42:51 2025] Client 88 connected
+[Sat Nov  1 15:42:51 2025] Client 89 connected
+[Sat Nov  1 15:42:51 2025] Client 90 connected
+[Sat Nov  1 15:42:51 2025] Client 91 connected
+[Sat Nov  1 15:42:51 2025] Client 92 connected
+[Sat Nov  1 15:42:51 2025] Client 93 connected
+[Sat Nov  1 15:42:51 2025] Client 94 connected
+[Sat Nov  1 15:42:51 2025] Client 95 connected
+[Sat Nov  1 15:42:51 2025] Client 96 connected
+[Sat Nov  1 15:42:51 2025] Client 97 connected
+[Sat Nov  1 15:42:51 2025] Client 98 connected
+[Sat Nov  1 15:42:51 2025] Client 87 connected
+[Sat Nov  1 15:42:51 2025] Client 99 connected
+[Sat Nov  1 15:43:16 2025] Login attempt: client_id=0, username=bob
+[Sat Nov  1 15:43:16 2025] bob logged in (client_id=0)
+[Thu Nov  6 22:12:38 2025] Loaded 6 users
+[Thu Nov  6 22:12:38 2025] Loaded 5 groups
+[Thu Nov  6 22:12:38 2025] Server started
+[Thu Nov  6 22:12:52 2025] New client on slot 0
+[Thu Nov  6 22:12:59 2025] qa logged in (slot 0)
+[Thu Nov  6 22:13:16 2025] New client on slot 1
+[Thu Nov  6 22:13:20 2025] bob logged in (slot 1)
+[Thu Nov  6 22:13:34 2025] bob disconnected
+[Thu Nov  6 22:13:42 2025] New client on slot 1
+[Thu Nov  6 22:13:46 2025] bob logged in (slot 1)
+[Thu Nov  6 22:18:00 2025] Slot 0 timeout
+[Thu Nov  6 22:18:00 2025] qa disconnected
+[Thu Nov  6 22:18:47 2025] Slot 1 timeout
+[Thu Nov  6 22:18:47 2025] bob disconnected
+[Thu Nov  6 22:42:42 2025] Server shutdown
+[Thu Nov  6 22:42:56 2025] Loaded 6 users
+[Thu Nov  6 22:42:56 2025] Loaded 5 groups
+[Thu Nov  6 22:42:56 2025] Server started
+[Thu Nov  6 22:43:15 2025] New client on slot 0
+[Thu Nov  6 22:43:19 2025] qa logged in (slot 0)
+[Thu Nov  6 22:43:39 2025] Server shutdown
+[Thu Nov  6 22:43:50 2025] Loaded 6 users
+[Thu Nov  6 22:43:50 2025] Loaded 5 groups
+[Thu Nov  6 22:43:50 2025] Server started
+[Thu Nov  6 22:44:05 2025] Loaded 6 users
+[Thu Nov  6 22:44:05 2025] Loaded 5 groups
+[Thu Nov  6 22:44:05 2025] Server started
+[Thu Nov  6 22:45:09 2025] Loaded 6 users
+[Thu Nov  6 22:45:09 2025] Loaded 5 groups
+[Thu Nov  6 22:45:09 2025] Server started
+[Thu Nov  6 22:45:23 2025] New client on slot 0
+[Thu Nov  6 22:45:26 2025] qa logged in (slot 0)
+[Thu Nov  6 22:48:26 2025] New client on slot 1
+[Thu Nov  6 22:48:30 2025] bob logged in (slot 1)
+[Thu Nov  6 22:54:08 2025] Slot 1 timeout
+[Thu Nov  6 22:54:08 2025] bob disconnected
+[Thu Nov  6 22:58:26 2025] New client on slot 1
+[Thu Nov  6 22:58:32 2025] bob logged in (slot 1)
+[Thu Nov  6 23:02:11 2025] New client on slot 2
+[Thu Nov  6 23:02:15 2025] eva logged in (slot 2)
+[Thu Nov  6 23:03:39 2025] Slot 1 timeout
+[Thu Nov  6 23:03:39 2025] bob disconnected
+[Thu Nov  6 23:06:23 2025] Slot 0 timeout
+[Thu Nov  6 23:06:23 2025] qa disconnected
+[Thu Nov  6 23:08:03 2025] Loaded 6 users
+[Thu Nov  6 23:08:03 2025] Loaded 5 groups
+[Thu Nov  6 23:08:03 2025] Server started
+[Thu Nov  6 23:08:15 2025] New client on slot 0
+[Thu Nov  6 23:08:18 2025] qa logged in (slot 0)
+[Thu Nov  6 23:08:36 2025] New client on slot 1
+[Thu Nov  6 23:08:39 2025] bob logged in (slot 1)
+[Thu Nov  6 23:09:19 2025] New client on slot 2
+[Thu Nov  6 23:09:24 2025] eva logged in (slot 2)
+[Thu Nov  6 23:13:48 2025] Slot 1 timeout
+[Thu Nov  6 23:13:48 2025] bob disconnected
+[Thu Nov  6 23:16:14 2025] Slot 0 timeout
+[Thu Nov  6 23:16:14 2025] qa disconnected
+[Thu Nov  6 23:21:23 2025] Slot 2 timeout
+[Thu Nov  6 23:21:23 2025] eva disconnected
+[Thu Nov  6 23:34:14 2025] Loaded 6 users
+[Thu Nov  6 23:34:14 2025] Loaded 5 groups
+[Thu Nov  6 23:34:14 2025] Server started
+[Thu Nov  6 23:34:23 2025] New client on slot 0
+[Thu Nov  6 23:34:27 2025] qa logged in (slot 0)
+[Thu Nov  6 23:34:33 2025] New client on slot 1
+[Thu Nov  6 23:34:37 2025] bob logged in (slot 1)
+[Thu Nov  6 23:34:43 2025] New client on slot 2
+[Thu Nov  6 23:36:07 2025] New client on slot 2
+[Thu Nov  6 23:36:11 2025] eva logged in (slot 2)
+[Thu Nov  6 23:41:12 2025] Slot 2 timeout
+[Thu Nov  6 23:41:12 2025] eva disconnected
+[Thu Nov  6 23:44:25 2025] Slot 1 timeout
+[Thu Nov  6 23:44:25 2025] bob disconnected
+[Thu Nov  6 23:46:27 2025] Loaded 6 users
+[Thu Nov  6 23:46:27 2025] Loaded 5 groups
+[Thu Nov  6 23:46:27 2025] Server started
+[Thu Nov  6 23:48:07 2025] New client on slot 0
+[Thu Nov  6 23:48:11 2025] qa logged in (slot 0)
+[Thu Nov  6 23:48:23 2025] New client on slot 1
+[Thu Nov  6 23:48:27 2025] bob logged in (slot 1)
+[Thu Nov  6 23:50:32 2025] New client on slot 2
+[Thu Nov  6 23:50:53 2025] New client on slot 2
+[Thu Nov  6 23:50:59 2025] eva logged in (slot 2)
+[Thu Nov  6 23:56:12 2025] New client on slot 3
+[Thu Nov  6 23:56:22 2025] New client on slot 3
+[Thu Nov  6 23:56:58 2025] New client on slot 3
+[Thu Nov  6 23:57:20 2025] bob disconnected
+[Thu Nov  6 23:57:24 2025] New client on slot 1
+[Thu Nov  6 23:57:29 2025] bob logged in (slot 1)
+[Thu Nov 20 11:40:27 2025] Loaded 6 users
+[Thu Nov 20 11:40:27 2025] Loaded 5 groups
+[Thu Nov 20 11:40:27 2025] Server started
+[Thu Nov 20 11:40:45 2025] New client on slot 0
+[Thu Nov 20 11:40:50 2025] qa logged in (slot 0)
+[Thu Nov 20 11:42:37 2025] New client on slot 1
+[Thu Nov 20 11:42:41 2025] bob logged in (slot 1)
+[Thu Nov 20 12:15:56 2025] Loaded 6 users
+[Thu Nov 20 12:15:56 2025] Loaded 5 groups
+[Thu Nov 20 12:15:56 2025] Server started with file transfer support
+[Thu Nov 20 12:16:09 2025] New client on slot 0
+[Thu Nov 20 12:16:13 2025] qa logged in (slot 0)
+[Thu Nov 20 12:16:50 2025] New client on slot 1
+[Thu Nov 20 12:16:53 2025] bob logged in (slot 1)
+[Thu Nov 20 12:17:26 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/file.txt
+[Thu Nov 20 12:17:26 2025] qa sending file /home/nguyenvanbao23it016/file.txt to bob
+[Thu Nov 20 12:17:26 2025] Sending file file.txt (6 bytes) to client 1
+[Thu Nov 20 12:17:26 2025] File transfer progress: 100% (6/6 bytes)
+[Thu Nov 20 12:17:26 2025] File transfer completed: 6 bytes sent
+[Thu Nov 20 12:20:31 2025] Server shutdown
+[Thu Nov 20 12:20:45 2025] Loaded 6 users
+[Thu Nov 20 12:20:45 2025] Loaded 5 groups
+[Thu Nov 20 12:20:45 2025] Server started with file transfer support
+[Thu Nov 20 12:20:54 2025] New client on slot 0
+[Thu Nov 20 12:20:59 2025] qa logged in (slot 0)
+[Thu Nov 20 12:21:19 2025] New client on slot 1
+[Thu Nov 20 12:21:23 2025] bob logged in (slot 1)
+[Thu Nov 20 12:22:03 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/file.txt
+[Thu Nov 20 12:22:03 2025] qa sending file /home/nguyenvanbao23it016/file.txt to bob
+[Thu Nov 20 12:22:04 2025] Sending file file.txt (6 bytes) to client 1
+[Thu Nov 20 12:22:04 2025] File transfer progress: 100% (6/6 bytes)
+[Thu Nov 20 12:22:04 2025] File transfer completed: 6 bytes sent
+[Thu Nov 20 12:30:17 2025] New client on slot 2
+[Thu Nov 20 12:36:24 2025] Loaded 6 users
+[Thu Nov 20 12:36:24 2025] Loaded 5 groups
+[Thu Nov 20 12:36:24 2025] Server started with file transfer support
+[Thu Nov 20 12:36:37 2025] New client on slot 0
+[Thu Nov 20 12:36:40 2025] qa logged in (slot 0)
+[Thu Nov 20 12:36:52 2025] New client on slot 1
+[Thu Nov 20 12:36:55 2025] bob logged in (slot 1)
+[Thu Nov 20 12:37:33 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/file.txt
+[Thu Nov 20 12:37:33 2025] qa sending file /home/nguyenvanbao23it016/file.txt to bob
+[Thu Nov 20 12:37:33 2025] Sending file file.txt (6 bytes) to client 1
+[Thu Nov 20 12:37:33 2025] File transfer progress: 100% (6/6 bytes)
+[Thu Nov 20 12:37:33 2025] File transfer completed: 6 bytes sent
+[Thu Nov 20 12:40:46 2025] Loaded 6 users
+[Thu Nov 20 12:40:46 2025] Loaded 5 groups
+[Thu Nov 20 12:40:46 2025] Server started with file transfer support
+[Thu Nov 20 12:40:55 2025] New client on slot 0
+[Thu Nov 20 12:40:59 2025] qa logged in (slot 0)
+[Thu Nov 20 12:41:06 2025] New client on slot 1
+[Thu Nov 20 12:41:09 2025] bob logged in (slot 1)
+[Thu Nov 20 12:41:34 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/file.txt
+[Thu Nov 20 12:41:34 2025] qa sending file /home/nguyenvanbao23it016/file.txt to bob
+[Thu Nov 20 12:41:34 2025] Sending file file.txt (6 bytes) to client 1
+[Thu Nov 20 12:41:34 2025] File transfer progress: 100% (6/6 bytes)
+[Thu Nov 20 12:41:35 2025] File transfer completed: 6 bytes sent
+[Thu Nov 20 12:43:20 2025] qa requesting file send to bob: test.txt
+[Thu Nov 20 12:43:28 2025] qa requesting file send to bob: test.txt
+[Thu Nov 20 12:43:59 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/IPC_Chat_Shared_memory/test.txt
+[Thu Nov 20 12:43:59 2025] qa sending file /home/nguyenvanbao23it016/IPC_Chat_Shared_memory/test.txt to bob
+[Thu Nov 20 12:43:59 2025] Sending file test.txt (13 bytes) to client 1
+[Thu Nov 20 12:43:59 2025] File transfer progress: 100% (13/13 bytes)
+[Thu Nov 20 12:43:59 2025] File transfer completed: 13 bytes sent
+[Thu Nov 20 12:51:28 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/large_text.txt
+[Thu Nov 20 12:51:28 2025] qa sending file /home/nguyenvanbao23it016/large_text.txt to bob
+[Thu Nov 20 12:51:28 2025] Sending file large_text.txt (138333 bytes) to client 1
+[Thu Nov 20 12:51:29 2025] File transfer progress: 20% (28672/138333 bytes)
+[Thu Nov 20 12:51:29 2025] File transfer progress: 50% (69632/138333 bytes)
+[Thu Nov 20 12:51:29 2025] File transfer progress: 100% (138333/138333 bytes)
+[Thu Nov 20 12:51:29 2025] File transfer completed: 138333 bytes sent
+[Thu Nov 20 12:55:04 2025] Loaded 6 users
+[Thu Nov 20 12:55:04 2025] Loaded 5 groups
+[Thu Nov 20 12:55:04 2025] Server started with file transfer support
+[Thu Nov 20 12:55:16 2025] New client on slot 0
+[Thu Nov 20 12:55:20 2025] qa logged in (slot 0)
+[Thu Nov 20 12:55:28 2025] New client on slot 1
+[Thu Nov 20 12:55:31 2025] bob logged in (slot 1)
+[Thu Nov 20 12:55:47 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/large_text.txt
+[Thu Nov 20 12:55:47 2025] qa sending file /home/nguyenvanbao23it016/large_text.txt to bob
+[Thu Nov 20 12:55:47 2025] Sending file large_text.txt (138333 bytes) to client 1
+[Thu Nov 20 12:55:47 2025] File transfer progress: 100% (138333/138333 bytes)
+[Thu Nov 20 12:55:47 2025] File transfer completed: 138333 bytes sent
+[Thu Nov 20 12:57:32 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/big_file.bin
+[Thu Nov 20 12:57:32 2025] qa sending file /home/nguyenvanbao23it016/big_file.bin to bob
+[Thu Nov 20 12:57:32 2025] Sending file big_file.bin (52428800 bytes) to client 1
+[Thu Nov 20 12:57:32 2025] File transfer progress: 0% (409600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 1% (819200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 2% (1228800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 3% (1638400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 3% (2048000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 4% (2457600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 5% (2867200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 6% (3276800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 7% (3686400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 7% (4096000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 8% (4505600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 9% (4915200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 10% (5324800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 10% (5734400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 11% (6144000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 12% (6553600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 13% (6963200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 14% (7372800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 14% (7782400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 15% (8192000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 16% (8601600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 17% (9011200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 17% (9420800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 18% (9830400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 19% (10240000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 20% (10649600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 21% (11059200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 21% (11468800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 22% (11878400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 23% (12288000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 24% (12697600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 25% (13107200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 25% (13516800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 26% (13926400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 27% (14336000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 28% (14745600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 28% (15155200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 29% (15564800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 30% (15974400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 31% (16384000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 32% (16793600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 32% (17203200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 33% (17612800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 34% (18022400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 35% (18432000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 35% (18841600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 36% (19251200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 37% (19660800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 38% (20070400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 39% (20480000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 39% (20889600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 40% (21299200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 41% (21708800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 42% (22118400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 42% (22528000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 43% (22937600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 44% (23347200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 45% (23756800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 46% (24166400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 46% (24576000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 47% (24985600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 48% (25395200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 49% (25804800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 50% (26214400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 50% (26624000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 51% (27033600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 52% (27443200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 53% (27852800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 53% (28262400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 54% (28672000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 55% (29081600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 56% (29491200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 57% (29900800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 57% (30310400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 58% (30720000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 59% (31129600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 60% (31539200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 60% (31948800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 61% (32358400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 62% (32768000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 63% (33177600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 64% (33587200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 64% (33996800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 65% (34406400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 66% (34816000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 67% (35225600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 67% (35635200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 68% (36044800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 69% (36454400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 70% (36864000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 71% (37273600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 71% (37683200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 72% (38092800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 73% (38502400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 74% (38912000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 75% (39321600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 75% (39731200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 76% (40140800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 77% (40550400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 78% (40960000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 78% (41369600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 79% (41779200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 80% (42188800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 81% (42598400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 82% (43008000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 82% (43417600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 83% (43827200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 84% (44236800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 85% (44646400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 85% (45056000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 86% (45465600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 87% (45875200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 88% (46284800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 89% (46694400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 89% (47104000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 90% (47513600/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 91% (47923200/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 92% (48332800/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 92% (48742400/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 93% (49152000/52428800 bytes)
+[Thu Nov 20 12:57:32 2025] File transfer progress: 94% (49561600/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer progress: 95% (49971200/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer progress: 96% (50380800/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer progress: 96% (50790400/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer progress: 97% (51200000/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer progress: 98% (51609600/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer progress: 99% (52019200/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer progress: 100% (52428800/52428800 bytes)
+[Thu Nov 20 12:57:33 2025] File transfer completed: 52428800 bytes sent
+[Thu Nov 20 13:02:48 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/large_text.txt
+[Thu Nov 20 13:02:48 2025] qa sending file /home/nguyenvanbao23it016/large_text.txt to bob
+[Thu Nov 20 13:02:48 2025] Sending file large_text.txt (113423 bytes) to client 1
+[Thu Nov 20 13:02:48 2025] File transfer progress: 100% (113423/113423 bytes)
+[Thu Nov 20 13:02:48 2025] File transfer completed: 113423 bytes sent
+[Thu Nov 20 13:06:43 2025] Loaded 6 users
+[Thu Nov 20 13:06:43 2025] Loaded 5 groups
+[Thu Nov 20 13:06:43 2025] Server started with file transfer support
+[Thu Nov 20 13:06:54 2025] New client on slot 0
+[Thu Nov 20 13:06:58 2025] qa logged in (slot 0)
+[Thu Nov 20 13:07:15 2025] New client on slot 1
+[Thu Nov 20 13:07:18 2025] bob logged in (slot 1)
+[Thu Nov 20 13:07:50 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/large_text.txt
+[Thu Nov 20 13:07:50 2025] qa sending file /home/nguyenvanbao23it016/large_text.txt to bob
+[Thu Nov 20 13:07:50 2025] Sending file large_text.txt (113423 bytes) to client 1
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 1/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 0)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 2/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 4096)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 3/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 8192)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 4/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 12288)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 5/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 16384)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 6/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 20480)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 7/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 24576)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 8/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 28672)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 9/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 32768)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 10/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 36864)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 11/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 40960)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 12/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 45056)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 13/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 49152)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 14/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 53248)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 15/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 57344)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 16/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 61440)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 17/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 65536)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 18/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 69632)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 19/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 73728)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 20/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 77824)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 21/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 81920)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 22/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 86016)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 23/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 90112)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 24/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 94208)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 25/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 98304)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 26/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 102400)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 27/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (4096 bytes at offset 106496)
+[Thu Nov 20 13:07:50 2025] Waiting for client ready signal (chunk 28/28)
+[Thu Nov 20 13:07:50 2025] Client ready, reading chunk from file
+[Thu Nov 20 13:07:50 2025] Read 2831 bytes from file, writing to shared memory
+[Thu Nov 20 13:07:50 2025] Signaling chunk ready (2831 bytes at offset 110592)
+[Thu Nov 20 13:07:50 2025] File transfer progress: 100% (113423/113423 bytes)
+[Thu Nov 20 13:07:51 2025] File transfer completed: 113423 bytes sent
+[Thu Nov 20 13:42:35 2025] Slot 0 (qa) timeout
+[Thu Nov 20 13:42:35 2025] qa disconnected
+[Thu Nov 20 13:42:35 2025] Slot 1 (bob) timeout
+[Thu Nov 20 13:42:35 2025] bob disconnected
+[Thu Nov 20 16:51:14 2025] Loaded 6 users
+[Thu Nov 20 16:51:14 2025] Loaded 5 groups
+[Thu Nov 20 16:51:14 2025] Server started with file transfer support
+[Thu Nov 20 16:51:15 2025] New client on slot 0
+[Thu Nov 20 16:51:25 2025] New client on slot 1
+[Thu Nov 20 16:51:35 2025] New client on slot 2
+[Thu Nov 20 17:22:42 2025] Loaded 6 users
+[Thu Nov 20 17:22:42 2025] Loaded 5 groups
+[Thu Nov 20 17:22:42 2025] Server started with file transfer support
+[Thu Nov 20 17:22:52 2025] New client on slot 0
+[Thu Nov 20 17:22:55 2025] qa logged in (slot 0)
+[Thu Nov 20 17:22:58 2025] New client on slot 1
+[Thu Nov 20 17:23:02 2025] bob logged in (slot 1)
+[Thu Nov 20 17:25:06 2025] qa disconnected
+[Thu Nov 20 17:25:12 2025] bob disconnected
+[Thu Nov 20 17:25:22 2025] Server shutdown
+[Thu Nov 20 17:40:58 2025] Loaded 6 users
+[Thu Nov 20 17:40:58 2025] Loaded 5 groups
+[Thu Nov 20 17:40:58 2025] Server started with file transfer support
+[Thu Nov 20 17:40:59 2025] New client on slot 0
+[Thu Nov 20 17:41:09 2025] New client on slot 1
+[Thu Nov 20 17:41:20 2025] New client on slot 2
+[Thu Nov 20 17:41:22 2025] qa logged in (slot 2)
+[Thu Nov 20 17:42:04 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/large_text.txt
+[Thu Nov 20 17:45:12 2025] Loaded 6 users
+[Thu Nov 20 17:45:12 2025] Loaded 5 groups
+[Thu Nov 20 17:45:12 2025] Server started with file transfer support
+[Thu Nov 20 17:45:13 2025] New client on slot 0
+[Thu Nov 20 17:45:23 2025] New client on slot 1
+[Thu Nov 20 17:45:33 2025] New client on slot 2
+[Thu Nov 20 17:45:37 2025] qa logged in (slot 2)
+[Thu Nov 20 17:48:35 2025] Loaded 6 users
+[Thu Nov 20 17:48:35 2025] Loaded 5 groups
+[Thu Nov 20 17:48:35 2025] Server started with file transfer support
+[Thu Nov 20 17:48:49 2025] New client on slot 0
+[Thu Nov 20 17:48:52 2025] qa logged in (slot 0)
+[Thu Nov 20 17:49:12 2025] New client on slot 1
+[Thu Nov 20 17:49:16 2025] bob logged in (slot 1)
+[Thu Nov 20 17:58:59 2025] Loaded 6 users
+[Thu Nov 20 17:58:59 2025] Loaded 5 groups
+[Thu Nov 20 17:58:59 2025] Server started with file transfer support
+[Thu Nov 20 17:59:09 2025] New client on slot 0
+[Thu Nov 20 17:59:12 2025] qa logged in (slot 0)
+[Thu Nov 20 18:04:27 2025] New client on slot 1
+[Thu Nov 20 18:04:30 2025] bob logged in (slot 1)
+[Thu Nov 20 18:05:33 2025] qa requesting file send to bob: /home/nguyenvanbao23it016/large_text.txt
+[Thu Nov 20 18:05:33 2025] qa sending file /home/nguyenvanbao23it016/large_text.txt to bob
+[Thu Nov 20 18:05:33 2025] Sending file large_text.txt (113423 bytes) to client 1
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 1/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 0)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 2/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 4096)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 3/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 8192)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 4/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 12288)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 5/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 16384)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 6/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 20480)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 7/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 24576)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 8/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 28672)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 9/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 32768)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 10/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 36864)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 11/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 40960)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 12/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 45056)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 13/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 49152)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 14/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 53248)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 15/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 57344)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 16/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 61440)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 17/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 65536)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 18/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 69632)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 19/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 73728)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 20/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 77824)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 21/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 81920)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 22/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 86016)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 23/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 90112)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 24/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 94208)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 25/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 98304)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 26/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 102400)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 27/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 4096 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (4096 bytes at offset 106496)
+[Thu Nov 20 18:05:33 2025] Waiting for client ready signal (chunk 28/28)
+[Thu Nov 20 18:05:33 2025] Client ready, reading chunk from file
+[Thu Nov 20 18:05:33 2025] Read 2831 bytes from file, writing to shared memory
+[Thu Nov 20 18:05:33 2025] Signaling chunk ready (2831 bytes at offset 110592)
+[Thu Nov 20 18:05:33 2025] File transfer progress: 100% (113423/113423 bytes)
+[Thu Nov 20 18:05:33 2025] File transfer completed: 113423 bytes sent
+[Thu Nov 20 18:14:09 2025] Loaded 6 users
+[Thu Nov 20 18:14:09 2025] Loaded 5 groups
+[Thu Nov 20 18:14:09 2025] Server started with file transfer support
+[Thu Nov 20 18:14:20 2025] New client on slot 0
+[Thu Nov 20 18:14:23 2025] qa logged in (slot 0)
+[Thu Nov 20 18:14:31 2025] New client on slot 1
+[Thu Nov 20 18:15:12 2025] New client on slot 1
+[Thu Nov 20 18:15:15 2025] bob logged in (slot 1)
+[Thu Nov 20 18:15:38 2025] Slot 2 (qa) timeout
+[Thu Nov 20 18:15:38 2025] qa disconnected
+[Thu Nov 20 18:16:51 2025] New client on slot 2
+[Thu Nov 20 18:16:55 2025] eva logged in (slot 2)
+[Fri Nov 21 00:48:20 2025] Loaded 6 users
+[Fri Nov 21 00:48:20 2025] Loaded 5 groups
+[Fri Nov 21 00:48:20 2025] Server started with file transfer support
+[Fri Nov 21 00:49:06 2025] New client on slot 0
+[Fri Nov 21 00:50:10 2025] New client on slot 0
+[Fri Nov 21 00:50:14 2025] eva logged in (slot 0)
+[Fri Nov 21 01:23:26 2025] Slot 0 (eva) timeout
+[Fri Nov 21 01:23:26 2025] eva disconnected
+[Fri Nov 21 10:03:10 2025] Loaded 6 users
+[Fri Nov 21 10:03:10 2025] Loaded 5 groups
+[Fri Nov 21 10:03:10 2025] Server started with file transfer support
+[Fri Nov 21 10:03:22 2025] New client on slot 0
+[Fri Nov 21 10:03:27 2025] bob logged in (slot 0)
+[Fri Nov 21 10:40:00 2025] New client on slot 1
+[Fri Nov 21 10:40:06 2025] eva logged in (slot 1)
+[Fri Nov 21 10:40:19 2025] New client on slot 2
+[Fri Nov 21 10:40:50 2025] New client on slot 2
+[Fri Nov 21 10:40:58 2025] New client on slot 2
+[Fri Nov 21 10:41:03 2025] alice logged in (slot 2)
+[Fri Nov 21 11:13:40 2025] Slot 2 (alice) timeout
+[Fri Nov 21 11:13:40 2025] alice disconnected
+[Fri Nov 21 11:13:50 2025] Slot 1 (eva) timeout
+[Fri Nov 21 11:13:50 2025] eva disconnected
+[Fri Nov 21 11:14:04 2025] Slot 0 (bob) timeout
+[Fri Nov 21 11:14:04 2025] bob disconnected
+[Fri Nov 21 11:41:48 2025] Loaded 6 users
+[Fri Nov 21 11:41:48 2025] Loaded 5 groups
+[Fri Nov 21 11:41:48 2025] Server started with file transfer support
+[Fri Nov 21 11:42:15 2025] New client on slot 0
+[Fri Nov 21 11:42:49 2025] New client on slot 0
+[Fri Nov 21 11:43:00 2025] New client on slot 1
+[Fri Nov 21 11:43:00 2025] bob logged in (slot 1)
+[Fri Nov 21 11:43:22 2025] New client on slot 0
+[Fri Nov 21 11:43:27 2025] eva logged in (slot 0)
+[Fri Nov 21 13:07:11 2025] Loaded 6 users
+[Fri Nov 21 13:07:11 2025] Loaded 5 groups
+[Fri Nov 21 13:07:11 2025] Server started with file transfer support
+[Fri Nov 21 13:07:27 2025] New client on slot 0
+[Fri Nov 21 13:07:31 2025] bob logged in (slot 0)
+[Fri Nov 21 13:07:36 2025] New client on slot 1
+[Fri Nov 21 13:07:42 2025] eva logged in (slot 1)
+[Fri Nov 21 13:37:43 2025] Slot 1 (eva) timeout
+[Fri Nov 21 13:37:43 2025] eva disconnected
+[Mon Dec  1 17:48:29 2025] Loaded 6 users
+[Mon Dec  1 17:48:29 2025] Loaded 5 groups
+[Mon Dec  1 17:48:29 2025] Server started with file transfer support
+[Mon Dec  1 17:48:41 2025] New client on slot 0
+[Mon Dec  1 17:48:45 2025] bob logged in (slot 0)
+[2025-12-01 17:49:10] Loaded 6 users
+[2025-12-01 17:49:10] Loaded 5 groups
+[2025-12-01 17:49:20] bob logged in
+[2025-12-01 17:49:46] qa logged in
+[2025-12-01 17:50:29] File transfer finished, bytes=13
+[2025-12-01 18:19:54] Loaded 6 users
+[2025-12-01 18:19:54] Loaded 5 groups
+[2025-12-01 18:20:06] Loaded 6 users
+[2025-12-01 18:20:06] Loaded 5 groups
+[2025-12-01 18:20:49] Loaded 6 users
+[2025-12-01 18:20:49] Loaded 5 groups
+[2025-12-01 18:20:59] bob logged in
+[2025-12-01 18:21:37] qa logged in
+[2025-12-01 18:25:29] File transfer finished, bytes=13
+[2025-12-01 18:34:02] Loaded 6 users
+[2025-12-01 18:34:02] Loaded 5 groups
+[2025-12-01 18:34:08] bob logged in
+[2025-12-02 20:41:40] Loaded 6 users
+[2025-12-02 20:41:40] Loaded 5 groups
+[2025-12-02 20:42:33] bob logged in
+[2025-12-02 20:43:00] qa logged in
+[2025-12-02 20:49:59] [SERVER] Loaded 6 users
+[2025-12-02 20:49:59] [SERVER] Loaded 5 groups
+[2025-12-02 20:49:59] [SERVER] Shared memory initialized
+[2025-12-02 20:49:59] [SERVER] Ready and accepting clients
+[2025-12-02 20:50:13] [AUTH] Waiting login on slot 0
+[2025-12-02 20:50:22] [IPC][READ] Server <- Client(0): bob:1234
+[2025-12-02 20:50:22] [AUTH] Login request slot=0, user=bob
+[2025-12-02 20:50:22] [SLOT] Slot 0 -> AUTHENTICATED
+[2025-12-02 20:50:22] [IPC][WRITE] Server -> Client(0): [32mLogin OK[0m
+
+[2025-12-02 20:50:22] [IPC][WRITE] Server -> Client(0): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 20:50:22] [AUTH][OK] User=bob authenticated, slot=0
+[2025-12-02 20:50:22] [SLOT] slot=0 user=bob logged in
+[2025-12-02 20:50:53] [AUTH] Waiting login on slot 1
+[2025-12-02 20:50:57] [IPC][READ] Server <- Client(1): qa:1234
+[2025-12-02 20:50:57] [AUTH] Login request slot=1, user=qa
+[2025-12-02 20:50:57] [SLOT] Slot 1 -> AUTHENTICATED
+[2025-12-02 20:50:57] [IPC][WRITE] Server -> Client(1): [32mLogin OK[0m
+
+[2025-12-02 20:50:57] [IPC][WRITE] Server -> Client(1): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 20:50:57] [AUTH][OK] User=qa authenticated, slot=1
+[2025-12-02 20:50:57] [SLOT] slot=1 user=qa logged in
+[2025-12-02 20:51:04] [IPC][READ] Server <- Client(0): /u bob hi
+[2025-12-02 20:51:04] [IPC][DISPATCH] From user=bob (slot=0): /u bob hi
+[2025-12-02 20:51:04] [IPC][WRITE] Server -> Client(0): [2025-12-02 20:51:04] [private bob -> bob] hi
+
+[2025-12-02 20:51:04] [IPC][DISPATCH] Private bob -> bob: hi
+[2025-12-02 20:51:21] [IPC][READ] Server <- Client(0): /u qa hi 
+[2025-12-02 20:51:21] [IPC][DISPATCH] From user=bob (slot=0): /u qa hi 
+[2025-12-02 20:51:21] [IPC][WRITE] Server -> Client(1): [2025-12-02 20:51:21] [private bob -> qa] hi 
+
+[2025-12-02 20:51:21] [IPC][DISPATCH] Private bob -> qa: hi 
+[2025-12-02 20:52:14] [IPC][READ] Server <- Client(1): hi
+[2025-12-02 20:52:14] [IPC][DISPATCH] From user=qa (slot=1): hi
+[2025-12-02 20:52:14] [IPC][WRITE] Server -> Client(0): [2025-12-02 20:52:14] [qa -> all] hi
+
+[2025-12-02 20:52:14] [IPC][WRITE] Server -> Client(1): [2025-12-02 20:52:14] [qa -> all] hi
+
+[2025-12-02 20:52:14] [IPC][DISPATCH] Broadcast from qa: hi
+[2025-12-02 20:52:28] [IPC][READ] Server <- Client(0): hi
+[2025-12-02 20:52:28] [IPC][DISPATCH] From user=bob (slot=0): hi
+[2025-12-02 20:52:28] [IPC][WRITE] Server -> Client(0): [2025-12-02 20:52:28] [bob -> all] hi
+
+[2025-12-02 20:52:28] [IPC][WRITE] Server -> Client(1): [2025-12-02 20:52:28] [bob -> all] hi
+
+[2025-12-02 20:52:28] [IPC][DISPATCH] Broadcast from bob: hi
+[2025-12-02 20:52:37] [IPC][READ] Server <- Client(1): hi
+[2025-12-02 20:52:37] [IPC][DISPATCH] From user=qa (slot=1): hi
+[2025-12-02 20:52:37] [IPC][WRITE] Server -> Client(0): [2025-12-02 20:52:37] [qa -> all] hi
+
+[2025-12-02 20:52:37] [IPC][WRITE] Server -> Client(1): [2025-12-02 20:52:37] [qa -> all] hi
+
+[2025-12-02 20:52:37] [IPC][DISPATCH] Broadcast from qa: hi
+[2025-12-02 21:00:48] [IPC][READ] Server <- Client(1): /bob hi qa
+[2025-12-02 21:00:48] [IPC][DISPATCH] From user=qa (slot=1): /bob hi qa
+[2025-12-02 21:00:48] [IPC][WRITE] Server -> Client(0): [2025-12-02 21:00:48] [qa -> all] /bob hi qa
+
+[2025-12-02 21:00:48] [IPC][WRITE] Server -> Client(1): [2025-12-02 21:00:48] [qa -> all] /bob hi qa
+
+[2025-12-02 21:00:48] [IPC][DISPATCH] Broadcast from qa: /bob hi qa
+[2025-12-02 21:01:40] [IPC][READ] Server <- Client(1): /u bob hi bob
+[2025-12-02 21:01:40] [IPC][DISPATCH] From user=qa (slot=1): /u bob hi bob
+[2025-12-02 21:01:40] [IPC][WRITE] Server -> Client(0): [2025-12-02 21:01:40] [private qa -> bob] hi bob
+
+[2025-12-02 21:01:40] [IPC][DISPATCH] Private qa -> bob: hi bob
+[2025-12-02 21:22:29] [SLOT][TIMEOUT] user=bob (slot=0)
+[2025-12-02 21:22:29] [IPC][WRITE] Server -> Client(0): Timeout
+
+[2025-12-02 21:22:29] [SLOT] User 'bob' disconnected (slot=0)
+[2025-12-02 21:22:29] [SLOT] Slot 0 reset -> FREE
+[2025-12-02 21:25:11] [SERVER] Loaded 6 users
+[2025-12-02 21:25:11] [SERVER] Loaded 5 groups
+[2025-12-02 21:25:11] [SERVER] Shared memory initialized
+[2025-12-02 21:25:11] [SERVER] Ready and accepting clients
+[2025-12-02 21:25:14] [AUTH] Waiting login on slot 0
+[2025-12-02 21:25:19] [IPC][READ] Server <- Client(0): bob:1234
+[2025-12-02 21:25:19] [AUTH] Login request slot=0, user=bob
+[2025-12-02 21:25:19] [SLOT] Slot 0 -> AUTHENTICATED
+[2025-12-02 21:25:19] [IPC][WRITE] Server -> Client(0): [32mLogin OK[0m
+
+[2025-12-02 21:25:19] [IPC][WRITE] Server -> Client(0): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 21:25:19] [AUTH][OK] User=bob authenticated, slot=0
+[2025-12-02 21:25:19] [SLOT] slot=0 user=bob logged in
+[2025-12-02 21:25:31] [IPC][READ] Server <- Client(0): /users
+[2025-12-02 21:25:31] [IPC][DISPATCH] From user=bob (slot=0): /users
+[2025-12-02 21:25:31] [IPC][WRITE] Server -> Client(0): Online users:
+bob
+
+[2025-12-02 21:25:38] [AUTH] Waiting login on slot 1
+[2025-12-02 21:25:41] [IPC][READ] Server <- Client(1): qa:1234
+[2025-12-02 21:25:41] [AUTH] Login request slot=1, user=qa
+[2025-12-02 21:25:41] [SLOT] Slot 1 -> AUTHENTICATED
+[2025-12-02 21:25:41] [IPC][WRITE] Server -> Client(1): [32mLogin OK[0m
+
+[2025-12-02 21:25:41] [IPC][WRITE] Server -> Client(1): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 21:25:41] [AUTH][OK] User=qa authenticated, slot=1
+[2025-12-02 21:25:41] [SLOT] slot=1 user=qa logged in
+[2025-12-02 21:29:07] [IPC][READ] Server <- Client(1): /u bob hi bob
+[2025-12-02 21:29:07] [IPC][DISPATCH] From user=qa (slot=1): /u bob hi bob
+[2025-12-02 21:29:07] [IPC][WRITE] Server -> Client(0): [2025-12-02 21:29:07] [private qa -> bob] hi bob
+
+[2025-12-02 21:29:07] [IPC][DISPATCH] Private qa -> bob: hi bob
+[2025-12-02 21:37:47] [SERVER] Loaded 6 users
+[2025-12-02 21:37:47] [SERVER] Loaded 5 groups
+[2025-12-02 21:37:47] [SERVER] Shared memory initialized
+[2025-12-02 21:37:47] [SERVER] Ready and accepting clients
+[2025-12-02 21:38:07] [AUTH] Waiting login on slot 0
+[2025-12-02 21:38:10] [IPC][READ] Server <- Client(0): bob:1234
+[2025-12-02 21:38:10] [AUTH] Login request slot=0, user=bob
+[2025-12-02 21:38:10] [SLOT] Slot 0 -> AUTHENTICATED
+[2025-12-02 21:38:10] [IPC][WRITE] Server -> Client(0): [32mLogin OK[0m
+
+[2025-12-02 21:38:10] [IPC][WRITE] Server -> Client(0): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 21:38:10] [AUTH][OK] User=bob authenticated, slot=0
+[2025-12-02 21:38:10] [SLOT] slot=0 user=bob logged in
+[2025-12-02 21:38:19] [AUTH] Waiting login on slot 1
+[2025-12-02 21:38:23] [IPC][READ] Server <- Client(1): eva:1234
+[2025-12-02 21:38:23] [AUTH] Login request slot=1, user=eva
+[2025-12-02 21:38:23] [SLOT] Slot 1 -> AUTHENTICATED
+[2025-12-02 21:38:23] [IPC][WRITE] Server -> Client(1): [32mLogin OK[0m
+
+[2025-12-02 21:38:23] [IPC][WRITE] Server -> Client(1): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 21:38:23] [AUTH][OK] User=eva authenticated, slot=1
+[2025-12-02 21:38:23] [SLOT] slot=1 user=eva logged in
+[2025-12-02 21:38:57] [IPC][READ] Server <- Client(0): @sendfile qa /home/nguyenvanbao23it016/large_text.txt
+[2025-12-02 21:38:57] [IPC][DISPATCH] From user=bob (slot=0): @sendfile qa /home/nguyenvanbao23it016/large_text.txt
+[2025-12-02 21:38:57] [IPC][WRITE] Server -> Client(0): [2025-12-02 21:38:57] User qa not online
+
+[2025-12-02 21:38:57] [FILE][ERROR] bob -> qa, user not online
+[2025-12-02 21:39:10] [IPC][READ] Server <- Client(0): @sendfile eva /home/nguyenvanbao23it016/large_text.txt
+[2025-12-02 21:39:10] [IPC][DISPATCH] From user=bob (slot=0): @sendfile eva /home/nguyenvanbao23it016/large_text.txt
+[2025-12-02 21:39:10] [IPC][WRITE] Server -> Client(1): Incoming file from bob: large_text.txt
+
+[2025-12-02 21:39:10] [FILE][START] Sender=bob -> Client(1), file=large_text.txt, size=113423
+[2025-12-02 21:39:10] [IPC][WRITE] Server -> Client(1): FILE_START:bob:large_text.txt:113423
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 4096/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 8192/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 12288/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 16384/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 20480/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 24576/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 28672/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 32768/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 36864/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 40960/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 45056/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 49152/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 53248/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 57344/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 61440/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 65536/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 69632/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 73728/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 77824/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 81920/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 86016/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 90112/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 94208/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 98304/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 102400/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 106496/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 110592/113423 bytes
+[2025-12-02 21:39:10] [FILE][SEND] Client(1) chunk progress: 113423/113423 bytes
+[2025-12-02 21:39:10] [IPC][WRITE] Server -> Client(1): FILE_END
+[2025-12-02 21:39:10] [FILE][END] Finished sending file large_text.txt to client(1), total=113423 bytes
+[2025-12-02 21:39:10] [IPC][WRITE] Server -> Client(0): [2025-12-02 21:39:10] [32mFile sent successfully (113423 bytes)[0m
+
+[2025-12-02 21:39:15] [FILE][OK] bob -> eva, file=large_text.txt, bytes=113423
+[2025-12-02 22:08:24] [SLOT][TIMEOUT] user=eva (slot=1)
+[2025-12-02 22:08:24] [IPC][WRITE] Server -> Client(1): Timeout
+
+[2025-12-02 22:08:24] [SLOT] User 'eva' disconnected (slot=1)
+[2025-12-02 22:08:24] [SLOT] Slot 1 reset -> FREE
+[2025-12-02 22:09:11] [SLOT][TIMEOUT] user=bob (slot=0)
+[2025-12-02 22:09:11] [IPC][WRITE] Server -> Client(0): Timeout
+
+[2025-12-02 22:09:11] [SLOT] User 'bob' disconnected (slot=0)
+[2025-12-02 22:09:11] [SLOT] Slot 0 reset -> FREE
+[2025-12-02 22:17:23] [SERVER] Shutting down
+[2025-12-02 22:17:33] [SERVER] Loaded 6 users
+[2025-12-02 22:17:33] [SERVER] Loaded 5 groups
+[2025-12-02 22:17:33] [SERVER] Shared memory initialized
+[2025-12-02 22:17:33] [SERVER] Ready and accepting clients
+[2025-12-02 22:17:45] [AUTH] Waiting login on slot 0
+[2025-12-02 22:17:48] [IPC][READ] Server <- Client(0): bob:1234
+[2025-12-02 22:17:48] [AUTH] Login request slot=0, user=bob
+[2025-12-02 22:17:48] [SLOT] Slot 0 -> AUTHENTICATED
+[2025-12-02 22:17:48] [IPC][WRITE] Server -> Client(0): [32mLogin OK[0m
+
+[2025-12-02 22:17:48] [IPC][WRITE] Server -> Client(0): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 22:17:48] [AUTH][OK] User=bob authenticated, slot=0
+[2025-12-02 22:17:48] [SLOT] slot=0 user=bob logged in
+[2025-12-02 22:17:56] [AUTH] Waiting login on slot 1
+[2025-12-02 22:18:01] [IPC][READ] Server <- Client(1): eva:1234
+[2025-12-02 22:18:01] [AUTH] Login request slot=1, user=eva
+[2025-12-02 22:18:01] [SLOT] Slot 1 -> AUTHENTICATED
+[2025-12-02 22:18:01] [IPC][WRITE] Server -> Client(1): [32mLogin OK[0m
+
+[2025-12-02 22:18:01] [IPC][WRITE] Server -> Client(1): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 22:18:01] [AUTH][OK] User=eva authenticated, slot=1
+[2025-12-02 22:18:01] [SLOT] slot=1 user=eva logged in
+[2025-12-02 22:18:06] [IPC][READ] Server <- Client(1): /groups
+[2025-12-02 22:18:06] [IPC][DISPATCH] From user=eva (slot=1): /groups
+[2025-12-02 22:18:06] [IPC][WRITE] Server -> Client(1): Your groups:
+group2 - QA_Team
+group3 - Project_Alpha
+group5 - Core_Team
+
+[2025-12-02 22:18:13] [IPC][READ] Server <- Client(0): /exit
+[2025-12-02 22:18:13] [SLOT] User 'bob' disconnected (slot=0)
+[2025-12-02 22:18:13] [SLOT] Slot 0 reset -> FREE
+[2025-12-02 22:18:22] [AUTH] Waiting login on slot 0
+[2025-12-02 22:18:25] [IPC][READ] Server <- Client(0): qa:1234
+[2025-12-02 22:18:25] [AUTH] Login request slot=0, user=qa
+[2025-12-02 22:18:25] [SLOT] Slot 0 -> AUTHENTICATED
+[2025-12-02 22:18:25] [IPC][WRITE] Server -> Client(0): [32mLogin OK[0m
+
+[2025-12-02 22:18:25] [IPC][WRITE] Server -> Client(0): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 22:18:25] [AUTH][OK] User=qa authenticated, slot=0
+[2025-12-02 22:18:25] [SLOT] slot=0 user=qa logged in
+[2025-12-02 22:18:51] [IPC][READ] Server <- Client(0): /g group2 himn
+[2025-12-02 22:18:51] [IPC][DISPATCH] From user=qa (slot=0): /g group2 himn
+[2025-12-02 22:18:51] [IPC][WRITE] Server -> Client(1): [2025-12-02 22:18:51] [qa @ group2] himn
+
+[2025-12-02 22:18:51] [IPC][WRITE] Server -> Client(0): [2025-12-02 22:18:51] [qa @ group2] himn
+
+[2025-12-02 22:18:51] [IPC][DISPATCH] Group qa -> group2: himn
+[2025-12-02 22:21:33] [IPC][READ] Server <- Client(0): /u qa hi
+[2025-12-02 22:21:33] [IPC][DISPATCH] From user=qa (slot=0): /u qa hi
+[2025-12-02 22:21:33] [IPC][WRITE] Server -> Client(0): [2025-12-02 22:21:33] [private qa -> qa] hi
+
+[2025-12-02 22:21:33] [IPC][DISPATCH] Private qa -> qa: hi
+[2025-12-02 22:21:42] [IPC][READ] Server <- Client(0): /u qa hi
+[2025-12-02 22:21:42] [IPC][DISPATCH] From user=qa (slot=0): /u qa hi
+[2025-12-02 22:21:42] [IPC][WRITE] Server -> Client(0): [2025-12-02 22:21:42] [private qa -> qa] hi
+
+[2025-12-02 22:21:42] [IPC][DISPATCH] Private qa -> qa: hi
+[2025-12-02 22:21:44] [IPC][READ] Server <- Client(0): /u qa hi
+[2025-12-02 22:21:44] [IPC][DISPATCH] From user=qa (slot=0): /u qa hi
+[2025-12-02 22:21:44] [IPC][WRITE] Server -> Client(0): [2025-12-02 22:21:44] [private qa -> qa] hi
+
+[2025-12-02 22:21:44] [IPC][DISPATCH] Private qa -> qa: hi
+[2025-12-02 22:21:45] [IPC][READ] Server <- Client(0): /u qa hi
+[2025-12-02 22:21:45] [IPC][DISPATCH] From user=qa (slot=0): /u qa hi
+[2025-12-02 22:21:45] [IPC][WRITE] Server -> Client(0): [2025-12-02 22:21:45] [private qa -> qa] hi
+
+[2025-12-02 22:21:45] [IPC][DISPATCH] Private qa -> qa: hi
+[2025-12-02 22:22:30] [IPC][READ] Server <- Client(0): /g eva hi
+[2025-12-02 22:22:30] [IPC][DISPATCH] From user=qa (slot=0): /g eva hi
+[2025-12-02 22:22:30] [IPC][WRITE] Server -> Client(0): You are not in this group
+
+[2025-12-02 22:23:01] [IPC][READ] Server <- Client(0): /u eva hi eva
+[2025-12-02 22:23:01] [IPC][DISPATCH] From user=qa (slot=0): /u eva hi eva
+[2025-12-02 22:23:01] [IPC][WRITE] Server -> Client(1): [2025-12-02 22:23:01] [private qa -> eva] hi eva
+
+[2025-12-02 22:23:01] [IPC][DISPATCH] Private qa -> eva: hi eva
+[2025-12-02 22:23:08] [IPC][READ] Server <- Client(0): /u eva hi
+[2025-12-02 22:23:08] [IPC][DISPATCH] From user=qa (slot=0): /u eva hi
+[2025-12-02 22:23:08] [IPC][WRITE] Server -> Client(1): [2025-12-02 22:23:08] [private qa -> eva] hi
+
+[2025-12-02 22:23:08] [IPC][DISPATCH] Private qa -> eva: hi
+[2025-12-02 22:48:07] [SLOT][TIMEOUT] user=eva (slot=1)
+[2025-12-02 22:48:07] [IPC][WRITE] Server -> Client(1): Timeout
+
+[2025-12-02 22:48:07] [SLOT] User 'eva' disconnected (slot=1)
+[2025-12-02 22:48:07] [SLOT] Slot 1 reset -> FREE
+[2025-12-02 22:53:09] [SLOT][TIMEOUT] user=qa (slot=0)
+[2025-12-02 22:53:09] [IPC][WRITE] Server -> Client(0): Timeout
+
+[2025-12-02 22:53:09] [SLOT] User 'qa' disconnected (slot=0)
+[2025-12-02 22:53:09] [SLOT] Slot 0 reset -> FREE
+[2025-12-02 23:17:55] [AUTH] Waiting login on slot 0
+[2025-12-02 23:18:03] [IPC][READ] Server <- Client(0): bob:1234
+[2025-12-02 23:18:03] [AUTH] Login request slot=0, user=bob
+[2025-12-02 23:18:03] [SLOT] Slot 0 -> AUTHENTICATED
+[2025-12-02 23:18:03] [IPC][WRITE] Server -> Client(0): [32mLogin OK[0m
+
+[2025-12-02 23:18:03] [IPC][WRITE] Server -> Client(0): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 23:18:03] [AUTH][OK] User=bob authenticated, slot=0
+[2025-12-02 23:18:03] [SLOT] slot=0 user=bob logged in
+[2025-12-02 23:18:14] [AUTH] Waiting login on slot 1
+[2025-12-02 23:18:17] [IPC][READ] Server <- Client(1): eva:1234
+[2025-12-02 23:18:17] [AUTH] Login request slot=1, user=eva
+[2025-12-02 23:18:17] [SLOT] Slot 1 -> AUTHENTICATED
+[2025-12-02 23:18:17] [IPC][WRITE] Server -> Client(1): [32mLogin OK[0m
+
+[2025-12-02 23:18:17] [IPC][WRITE] Server -> Client(1): Commands:
+  /users                : Show online users
+  /groups               : Show your groups
+  /u <user> <msg>       : Send a private message
+  /g <group> <msg>      : Send a group message
+  /ufile <user> <file>  : Send a file to a user
+  /gfile <group> <file> : Send a file to a group
+  /uh <user>            : Enter chat mode with a user
+  /gh <group>           : Enter chat mode with a group
+  /exit                 : Leave chat mode or logout
+
+[2025-12-02 23:18:17] [AUTH][OK] User=eva authenticated, slot=1
+[2025-12-02 23:18:17] [SLOT] slot=1 user=eva logged in
+[2025-12-02 23:19:18] [IPC][READ] Server <- Client(0): /u eva hi eva
+[2025-12-02 23:19:18] [IPC][DISPATCH] From user=bob (slot=0): /u eva hi eva
+[2025-12-02 23:19:18] [IPC][WRITE] Server -> Client(1): [2025-12-02 23:19:18] [private bob -> eva] hi eva
+
+[2025-12-02 23:19:18] [IPC][DISPATCH] Private bob -> eva: hi eva
+[2025-12-02 23:45:19] [IPC][READ] Server <- Client(0): ufile eva /home/nguyenvanbao23it016/file.txt
+[2025-12-02 23:45:19] [IPC][DISPATCH] From user=bob (slot=0): ufile eva /home/nguyenvanbao23it016/file.txt
+[2025-12-02 23:45:19] [IPC][WRITE] Server -> Client(0): [2025-12-02 23:45:19] [bob -> all] ufile eva /home/nguyenvanbao23it016/file.txt
+
+[2025-12-02 23:45:19] [IPC][WRITE] Server -> Client(1): [2025-12-02 23:45:19] [bob -> all] ufile eva /home/nguyenvanbao23it016/file.txt
+
+[2025-12-02 23:45:19] [IPC][DISPATCH] Broadcast from bob: ufile eva /home/nguyenvanbao23it016/file.txt
+[2025-12-02 23:45:31] [IPC][READ] Server <- Client(0): @sendfile eva /home/nguyenvanbao23it016/file.txt
+[2025-12-02 23:45:31] [IPC][DISPATCH] From user=bob (slot=0): @sendfile eva /home/nguyenvanbao23it016/file.txt
+[2025-12-02 23:45:31] [IPC][WRITE] Server -> Client(1): Incoming file from bob: file.txt
+
+[2025-12-02 23:45:31] [FILE][START] Sender=bob -> Client(1), file=file.txt, size=6
+[2025-12-02 23:45:31] [IPC][WRITE] Server -> Client(1): FILE_START:bob:file.txt:6
+[2025-12-02 23:45:31] [FILE][SEND] Client(1) chunk progress: 6/6 bytes
+[2025-12-02 23:45:31] [IPC][WRITE] Server -> Client(1): FILE_END
+[2025-12-02 23:45:31] [FILE][END] Finished sending file file.txt to client(1), total=6 bytes
+[2025-12-02 23:45:31] [IPC][WRITE] Server -> Client(0): [2025-12-02 23:45:31] [32mFile sent successfully (6 bytes)[0m
+
+[2025-12-02 23:45:31] [IPC][WRITE] Server -> Client(1): [2025-12-02 23:45:31] [32mFile saved to downloads/bob_file.txt[0m
+
+[2025-12-02 23:45:31] [FILE][OK] bob -> eva, file=file.txt, bytes=6
+[2025-12-02 23:48:18] [SLOT][TIMEOUT] user=eva (slot=1)
+[2025-12-02 23:48:18] [IPC][WRITE] Server -> Client(1): Timeout
+
+[2025-12-02 23:48:18] [SLOT] User 'eva' disconnected (slot=1)
+[2025-12-02 23:48:18] [SLOT] Slot 1 reset -> FREE
+[2025-12-03 00:15:32] [SLOT][TIMEOUT] user=bob (slot=0)
+[2025-12-03 00:15:32] [IPC][WRITE] Server -> Client(0): Timeout
+
+[2025-12-03 00:15:32] [SLOT] User 'bob' disconnected (slot=0)
+[2025-12-03 00:15:32] [SLOT] Slot 0 reset -> FREE
